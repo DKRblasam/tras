@@ -6,12 +6,10 @@ id_rsa
 id_ed25519
 **/credentials*
 **/secrets*
-
-.env
-.env.*
 !.env.example
-*.pem
-*.key
-id_rsa
-id_ed25519
 .DS_Store
+
+
+*/__pycache__/*
+__pycache__/
+
