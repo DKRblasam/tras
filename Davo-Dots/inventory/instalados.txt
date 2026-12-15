@@ -1,0 +1,2113 @@
+
+==========================================
+ SISTEMA DE PAQUETES
+==========================================
+NAME="Fedora Linux"
+VERSION="44 (WSL)"
+RELEASE_TYPE=stable
+ID=fedora
+VERSION_ID=44
+VERSION_CODENAME=""
+PRETTY_NAME="Fedora Linux 44 (WSL)"
+ANSI_COLOR="0;38;2;60;110;180"
+LOGO=fedora-logo-icon
+CPE_NAME="cpe:/o:fedoraproject:fedora:44"
+DEFAULT_HOSTNAME="fedora"
+HOME_URL="https://fedoraproject.org/"
+DOCUMENTATION_URL="https://docs.fedoraproject.org/en-US/fedora/f44/"
+SUPPORT_URL="https://ask.fedoraproject.org/"
+BUG_REPORT_URL="https://bugzilla.redhat.com/"
+REDHAT_BUGZILLA_PRODUCT="Fedora"
+REDHAT_BUGZILLA_PRODUCT_VERSION=44
+REDHAT_SUPPORT_PRODUCT="Fedora"
+REDHAT_SUPPORT_PRODUCT_VERSION=44
+SUPPORT_END=2027-05-19
+VARIANT="WSL"
+VARIANT_ID=wsl
+
+==========================================
+ PAQUETES RPM
+==========================================
+7zip	26.06-1.fc44.x86_64
+aardvark-dns	1.17.1-1.fc44.x86_64
+abattis-cantarell-vf-fonts	0.301-17.fc44.noarch
+abseil-cpp	20260107.1-1.fc44.x86_64
+acl	2.4.0-1.fc44.x86_64
+adobe-mappings-cmap	20231115-5.fc44.noarch
+adobe-mappings-cmap-deprecated	20231115-5.fc44.noarch
+adobe-mappings-pdf	20190401-12.fc44.noarch
+adwaita-cursor-theme	50.0-1.fc44.noarch
+adwaita-icon-theme	50.0-1.fc44.noarch
+adwaita-icon-theme-legacy	46.2-7.fc44.noarch
+adwaita-mono-fonts	50.0-1.fc44.noarch
+adwaita-sans-fonts	50.0-1.fc44.noarch
+alsa-lib	1.2.16.1-1.fc44.x86_64
+alsa-plugins-pulseaudio	1.2.12-7.fc44.x86_64
+alsa-ucm	1.2.16.1-1.fc44.noarch
+alsa-utils	1.2.16-1.fc44.x86_64
+alternatives	1.33-5.fc44.x86_64
+apr	1.7.6-5.fc44.x86_64
+apr-util	1.6.5-1.fc44.x86_64
+apr-util-lmdb	1.6.5-1.fc44.x86_64
+apr-util-openssl	1.6.5-1.fc44.x86_64
+aribb24	1.0.3^20160216git5e9be27-5.fc44.x86_64
+atk	2.60.7-1.fc44.x86_64
+at-spi2-atk	2.60.7-1.fc44.x86_64
+at-spi2-core	2.60.7-1.fc44.x86_64
+attr	2.6.0-1.fc44.x86_64
+audit-libs	4.2.1-1.fc44.x86_64
+authselect	1.7.1-1.fc44.x86_64
+authselect-libs	1.7.1-1.fc44.x86_64
+autoconf	2.72-10.fc44.noarch
+automake	1.18.1-4.fc44.noarch
+avahi-glib	0.9~rc2-8.fc44.x86_64
+avahi-libs	0.9~rc2-8.fc44.x86_64
+bash	5.3.9-3.fc44.x86_64
+bash-color-prompt	0.7.1-3.fc44.noarch
+bash-completion	2.17-2.fc44.noarch
+bat	0.26.1-4.fc44.x86_64
+bind-libs	9.18.51^git20261102.973d8646-3.fc44.x86_64
+bind-utils	9.18.51^git20261102.973d8646-3.fc44.x86_64
+binutils	2.46.1-1.fc44.x86_64
+bluez-libs	5.88-1.fc44.x86_64
+boost-atomic	1.90.0-7.fc44.x86_64
+boost-chrono	1.90.0-7.fc44.x86_64
+boost-container	1.90.0-7.fc44.x86_64
+boost-date-time	1.90.0-7.fc44.x86_64
+boost-filesystem	1.90.0-7.fc44.x86_64
+boost-regex	1.90.0-7.fc44.x86_64
+boost-thread	1.90.0-7.fc44.x86_64
+brotli	1.2.1-1.fc44.x86_64
+brotli-devel	1.2.1-1.fc44.x86_64
+btop	1.4.7-1.fc44.x86_64
+bubblewrap	0.12.0-1.fc44.x86_64
+bzip2	1.0.8-23.fc44.x86_64
+bzip2-devel	1.0.8-23.fc44.x86_64
+bzip2-libs	1.0.8-23.fc44.x86_64
+ca-certificates	2026.2.92_v9.0.319-2.fc44.noarch
+cairo	1.18.6-1.fc44.x86_64
+cairo-gobject	1.18.6-1.fc44.x86_64
+cargo	1.100.0-1.fc44.x86_64
+catatonit	0.2.1-5.fc44.x86_64
+cdparanoia-libs	10.2-50.fc44.x86_64
+chafa	1.18.3-1.fc44.x86_64
+chafa-libs	1.18.3-1.fc44.x86_64
+cjson	1.7.19-1.fc44.x86_64
+clang	22.1.8-4.fc44.x86_64
+clang-libs	22.1.8-4.fc44.x86_64
+clang-resource-filesystem	22.1.8-4.fc44.x86_64
+cmake	4.3.0-1.fc44.x86_64
+cmake-data	4.3.0-1.fc44.noarch
+cmake-filesystem	4.3.0-1.fc44.x86_64
+codec2	1.2.0-9.fc44.x86_64
+colord-libs	1.4.8-4.fc44.x86_64
+compat-lua-libs	5.1.5-31.fc44.x86_64
+compiler-rt	22.1.8-4.fc44.x86_64
+composefs	1.0.8-5.fc44.x86_64
+composefs-libs	1.0.8-5.fc44.x86_64
+conmon	2.2.1-2.fc44.x86_64
+containerd.io	2.4.2-4.fc44.x86_64
+containers-common	0.67.2-1.fc44.noarch
+containers-common-extra	0.67.2-1.fc44.noarch
+container-selinux	2.251.0-1.fc44.noarch
+coreutils	9.10-5.fc44.x86_64
+coreutils-common	9.10-5.fc44.x86_64
+cpp	16.2.1-3.fc44.x86_64
+cracklib	2.10.3-1.fc44.x86_64
+cracklib-dicts	2.10.3-1.fc44.x86_64
+criu	4.3.1-1.fc44.x86_64
+criu-libs	4.3.1-1.fc44.x86_64
+crun	1.30-1.fc44.x86_64
+crypto-policies	20251128-3.git19878fe.fc44.noarch
+cryptsetup-libs	2.8.9-1.fc44.x86_64
+ctags	6.2.1-3.fc44.x86_64
+cups-filesystem	2.4.19-3.fc44.noarch
+cups-libs	2.4.19-3.fc44.x86_64
+curl	8.18.0-14.fc44.x86_64
+cyrus-sasl-lib	2.1.28-35.fc44.x86_64
+dbus	1.16.4-2.fc44.x86_64
+dbus-broker	37-8.fc44.x86_64
+dbus-common	1.16.4-2.fc44.noarch
+dbus-libs	1.16.4-2.fc44.x86_64
+dconf	0.49.0-5.fc44.x86_64
+default-editor	8.7.1-2.fc44.noarch
+default-fonts-core-sans	4.3-1.fc44.noarch
+desktop-file-utils	0.28-5.fc44.x86_64
+device-mapper	1.02.212-2.fc44.x86_64
+device-mapper-libs	1.02.212-2.fc44.x86_64
+diffstat	1.69-1.fc44.x86_64
+diffutils	3.12-5.fc44.x86_64
+dnf5	5.4.8.0-2.fc44.x86_64
+dnf5-plugins	5.4.8.0-2.fc44.x86_64
+dnf-data	4.24.0-3.fc44.noarch
+dnf-plugins-core	4.10.1-9.fc44.noarch
+dns-root-data	2026260100-2.fc44.noarch
+docker-buildx-plugin	0.39.1-1.fc44.x86_64
+docker-ce	29.10.1-1.fc44.x86_64
+docker-ce-cli	29.10.1-1.fc44.x86_64
+docker-ce-rootless-extras	29.10.1-1.fc44.x86_64
+docker-compose-plugin	5.8.1-1.fc44.x86_64
+doxygen	1.16.1-3.fc44.x86_64
+duktape	2.7.0-11.fc44.x86_64
+dyninst	13.0.0-9.fc44.x86_64
+ed	1.22.5-2.fc44.x86_64
+efivar-libs	39-12.fc44.x86_64
+elfutils-debuginfod-client	0.197-1.fc44.x86_64
+elfutils-debuginfod-client-devel	0.197-1.fc44.x86_64
+elfutils-default-yama-scope	0.197-1.fc44.noarch
+elfutils-devel	0.197-1.fc44.x86_64
+elfutils-libelf	0.197-1.fc44.x86_64
+elfutils-libelf-devel	0.197-1.fc44.x86_64
+elfutils-libs	0.197-1.fc44.x86_64
+emacs-filesystem	30.2-2.fc44.x86_64
+exempi	2.6.4-9.fc44.x86_64
+exiv2	0.28.9-1.fc44.x86_64
+exiv2-libs	0.28.9-1.fc44.x86_64
+expat	2.9.0-1.fc44.x86_64
+eza	0.23.5-1.fc44.x86_64
+fastfetch	2.68.1-1.fc44.x86_64
+fd-find	10.5.2-1.fc44.x86_64
+fdk-aac-free	2.0.3-2.fc44.x86_64
+fedora-gpg-keys	44-2.noarch
+fedora-logos	42.0.1-3.fc44.noarch
+fedora-release-common	44-18.noarch
+fedora-release-container	44-18.noarch
+fedora-release-identity-wsl	44-18.noarch
+fedora-release-wsl	44-18.noarch
+fedora-repos	44-2.noarch
+fftw-libs-single	3.3.10-17.fc44.x86_64
+file	5.48-2.fc44.x86_64
+file-libs	5.48-2.fc44.x86_64
+filesystem	3.18-52.fc44.x86_64
+findutils	4.10.0-7.fc44.x86_64
+flac-libs	1.5.0-8.fc44.x86_64
+fmt	11.2.0-4.fc44.x86_64
+fontconfig	2.17.0-5.fc44.x86_64
+fonts-filesystem	5.0.0-2.fc44.noarch
+freetype	2.14.3-1.fc44.x86_64
+fribidi	1.0.18-1.fc44.x86_64
+fstrm	0.6.1-14.fc44.x86_64
+fuse3	3.18.3-1.fc44.x86_64
+fuse3-libs	3.18.3-1.fc44.x86_64
+fuse-common	3.18.3-1.fc44.x86_64
+fuse-overlayfs	1.17-1.fc44.x86_64
+fzf	0.75.0-2.fc44.x86_64
+game-music-emu	0.6.4-3.fc44.x86_64
+gawk	5.3.2-3.fc44.x86_64
+gawk-all-langpacks	5.3.2-3.fc44.x86_64
+gcc	16.2.1-3.fc44.x86_64
+gcc-c++	16.2.1-3.fc44.x86_64
+gd	2.3.3-21.fc44.x86_64
+gdb	18.1-1.fc44.x86_64
+gdb-headless	18.1-1.fc44.x86_64
+gdbm	1.23-11.fc44.x86_64
+gdbm-libs	1.23-11.fc44.x86_64
+gdk-pixbuf2	2.44.6^really2.44.4-3.fc44.x86_64
+geoclue2	2.8.2-1.fc44.x86_64
+gettext	0.26-5.fc44.x86_64
+gettext-common-devel	0.26-5.fc44.noarch
+gettext-devel	0.26-5.fc44.x86_64
+gettext-envsubst	0.26-5.fc44.x86_64
+gettext-libs	0.26-5.fc44.x86_64
+gettext-runtime	0.26-5.fc44.x86_64
+giflib	6.1.3-2.fc44.x86_64
+git	2.56.1-1.fc44.x86_64
+git-core	2.56.1-1.fc44.x86_64
+git-core-doc	2.56.1-1.fc44.noarch
+git-delta	0.20.1-1.fc44.x86_64
+glib2	2.88.4-1.fc44.x86_64
+glibc	2.43-9.fc44.i686
+glibc	2.43-9.fc44.x86_64
+glibc-common	2.43-9.fc44.x86_64
+glibc-devel	2.43-9.fc44.x86_64
+glibc-gconv-extra	2.43-9.fc44.i686
+glibc-gconv-extra	2.43-9.fc44.x86_64
+glibc-langpack-en	2.43-9.fc44.x86_64
+glibc-minimal-langpack	2.43-9.fc44.x86_64
+glib-networking	2.80.1-8.fc44.x86_64
+glycin-libs	2.1.5-1.fc44.x86_64
+glycin-loaders	2.1.5-1.fc44.x86_64
+gmp	6.3.0-5.fc44.x86_64
+gnulib-l10n	20241231-2.fc44.noarch
+gnupg2	2.4.9-16.fc44.x86_64
+gnupg2-dirmngr	2.4.9-16.fc44.x86_64
+gnupg2-gpg-agent	2.4.9-16.fc44.x86_64
+gnupg2-gpgconf	2.4.9-16.fc44.x86_64
+gnupg2-keyboxd	2.4.9-16.fc44.x86_64
+gnupg2-verify	2.4.9-16.fc44.x86_64
+gnutls	3.8.13-1.fc44.x86_64
+gnutls-dane	3.8.13-1.fc44.x86_64
+gobject-introspection	1.86.0-3.fc44.x86_64
+google-droid-sans-fonts	20200215-24.fc44.noarch
+google-noto-fonts-common	20251201-2.fc44.noarch
+google-noto-sans-vf-fonts	20251201-2.fc44.noarch
+gpgme	2.0.1-5.fc44.x86_64
+gpgmepp	2.0.1-5.fc44.x86_64
+gpg-pubkey	060a61c51b558a7f742b77aac52feb6b621e9f35-58ade481.(none)
+gpg-pubkey	2e375fe24edff0f2e0d8e165ed5b58c5befa00e2-695bd535.(none)
+gpg-pubkey	36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6-6786af3b.(none)
+gpg-pubkey	de15b14486cd377b9e876e1a234654da9a296436-6307a177.(none)
+gpm-libs	1.20.7-53.fc44.x86_64
+graphene	1.10.8-4.fc44.x86_64
+graphite2	1.3.14-20.fc44.x86_64
+graphviz	14.1.4-2.fc44.x86_64
+graphviz-libs	14.1.4-2.fc44.x86_64
+grep	3.12-3.fc44.x86_64
+groff-base	1.23.0-12.fc44.x86_64
+gsettings-desktop-schemas	50.1-1.fc44.x86_64
+gsm	1.0.24-2.fc44.x86_64
+gstreamer1	1.28.9-1.fc44.x86_64
+gstreamer1-plugins-base	1.28.9-1.fc44.x86_64
+gtk3	3.24.52-2.fc44.x86_64
+gtk-update-icon-cache	3.24.52-2.fc44.x86_64
+gts	0.7.6-52.20121130.fc44.x86_64
+gzip	1.14-2.fc44.x86_64
+harfbuzz	14.1.0-2.fc44.x86_64
+hicolor-icon-theme	0.18-3.fc44.noarch
+highway	1.3.0-2.fc44.x86_64
+hiredis	1.2.0-8.fc44.x86_64
+hostname	3.25-4.fc44.x86_64
+htop	3.4.1-3.fc44.x86_64
+hwdata	0.413-1.fc44.noarch
+hwloc-libs	2.14.0-1.fc44.x86_64
+icu-tzdata	2026f-1.fc44.remi.noarch
+ilbc	3.0.4-19.fc44.x86_64
+ima-evm-utils-libs	1.6.2-8.fc44.x86_64
+inih	62-2.fc44.x86_64
+inih-cpp	62-2.fc44.x86_64
+inotify-tools	4.23.9.0-6.fc44.x86_64
+intel-mediasdk	23.2.2-11.fc44.x86_64
+intel-vpl-gpu-rt	26.3.4-1.fc44.x86_64
+iproute	6.17.0-2.fc44.x86_64
+iptables-legacy	1.8.11-13.fc44.x86_64
+iptables-legacy-libs	1.8.11-13.fc44.x86_64
+iptables-libs	1.8.11-13.fc44.x86_64
+iputils	20250605-2.fc44.x86_64
+iso-codes	4.20.1-3.fc44.noarch
+jansson	2.14-4.fc44.x86_64
+jbig2dec-libs	0.20-8.fc44.x86_64
+jbigkit-libs	2.1-33.fc44.x86_64
+jdk-26	26.0.2-10.x86_64
+jemalloc	5.3.0-14.fc44.x86_64
+jq	1.8.1-3.fc44.x86_64
+json-c	0.18-8.fc44.x86_64
+jsoncpp	1.9.6-3.fc44.x86_64
+json-glib	1.10.8-5.fc44.x86_64
+kbd	2.9.0-4.fc44.x86_64
+kbd-legacy	2.9.0-4.fc44.noarch
+kbd-misc	2.9.0-4.fc44.noarch
+kernel-headers	7.3.3-200.fc44.x86_64
+keyutils-libs	1.6.3-7.fc44.x86_64
+keyutils-libs-devel	1.6.3-7.fc44.x86_64
+kmod	34.2-4.fc44.x86_64
+kmod-libs	34.2-4.fc44.x86_64
+krb5-devel	1.22.3-1.fc44.x86_64
+krb5-libs	1.22.3-1.fc44.x86_64
+kubectl	1.37.3-150500.1.1.x86_64
+lame-libs	3.100-21.fc44.x86_64
+lasi	1.1.3-18.fc44.x86_64
+lcms2	2.16-7.fc44.x86_64
+less	710-2.fc44.x86_64
+less-color	710-2.fc44.x86_64
+libacl	2.4.0-1.fc44.x86_64
+libaom	3.15.3-1.fc44.x86_64
+libarchive	3.8.7-1.fc44.x86_64
+libaribcaption	1.1.1-4.fc44.x86_64
+libassuan	2.5.7-5.fc44.x86_64
+libasyncns	0.8-34.fc44.x86_64
+libatomic	16.2.1-3.fc44.x86_64
+libattr	2.6.0-1.fc44.x86_64
+libavcodec-free	8.1.3-3.fc44.x86_64
+libavformat-free	8.1.3-3.fc44.x86_64
+libavif	1.3.0-4.fc44.x86_64
+libavutil-free	8.1.3-3.fc44.x86_64
+libblkid	2.41.6-1.fc44.x86_64
+libbluray	1.4.0-3.fc44.x86_64
+libbpf	1.6.3-2.fc44.x86_64
+libbrotli	1.2.1-1.fc44.x86_64
+libbsd	0.12.2-7.fc44.x86_64
+libcamera	0.7.2-2.fc44.x86_64
+libcamera-ipa	0.7.2-2.fc44.x86_64
+libcanberra	0.30-39.fc44.x86_64
+libcanberra-gtk3	0.30-39.fc44.x86_64
+libcap	2.78-1.fc44.x86_64
+libcap-ng	0.9.6-1.fc44.x86_64
+libcbor	0.13.0-2.fc44.x86_64
+libcgroup	3.0-10.fc44.x86_64
+libchromaprint	1.6.0-4.fc44.x86_64
+libcloudproviders	0.4.1-1.fc44.x86_64
+libcom_err	1.47.3-4.fc44.x86_64
+libcom_err-devel	1.47.3-4.fc44.x86_64
+libcomps	0.1.25-1.fc44.x86_64
+libcue	2.3.0-14.fc44.x86_64
+libcurl	8.18.0-14.fc44.x86_64
+libcurl-devel	8.18.0-14.fc44.x86_64
+libdatrie	0.2.14-2.fc44.x86_64
+libdav1d	1.5.5-1.fc44.x86_64
+libdnf	0.76.0-1.fc44.x86_64
+libdnf5	5.4.8.0-2.fc44.x86_64
+libdnf5-cli	5.4.8.0-2.fc44.x86_64
+libdnf5-plugin-expired-pgp-keys	5.4.8.0-2.fc44.x86_64
+libdnf5-plugin-systemd-inhibit	5.4.8.0-2.fc44.x86_64
+libdrm	2.4.134-1.fc44.x86_64
+libdvdnav	7.0.0-1.fc44.x86_64
+libdvdread	7.0.1-1.fc44.x86_64
+libebur128	1.2.6-15.fc44.x86_64
+libeconf	0.7.9-3.fc44.x86_64
+libedit	3.1-59.20260512cvs.fc44.x86_64
+libepoxy	1.5.10-12.fc44.x86_64
+libevent	2.1.13-1.fc44.x86_64
+libfdisk	2.41.6-1.fc44.x86_64
+libffi	3.5.2-2.fc44.x86_64
+libffi-devel	3.5.2-2.fc44.x86_64
+libfido2	1.16.0-5.fc44.x86_64
+libfsverity	1.6-4.fc44.x86_64
+libgcc	16.2.1-3.fc44.i686
+libgcc	16.2.1-3.fc44.x86_64
+libgcrypt	1.12.2-1.fc44.x86_64
+libgexiv2	0.16.2-1.fc44.x86_64
+libgit2	1.9.7-1.fc44.x86_64
+libglvnd	1.7.0-9.fc44.x86_64
+libglvnd-egl	1.7.0-9.fc44.x86_64
+libglvnd-gles	1.7.0-9.fc44.x86_64
+libglvnd-glx	1.7.0-9.fc44.x86_64
+libgomp	16.2.1-3.fc44.x86_64
+libgpg-error	1.58-2.fc44.x86_64
+libgs	10.06.0-4.fc44.x86_64
+libgsf	1.14.61-3.fc44.x86_64
+libgudev	238-9.fc44.x86_64
+libgusb	0.4.9-5.fc44.x86_64
+libgxps	0.3.2-12.fc44.x86_64
+libheif	1.23.7-1.fc44.x86_64
+libheif-ffmpeg	1.23.7-1.fc44.x86_64
+libibverbs	61.1^20260812git975bdaf-1.fc44.x86_64
+libICE	1.1.2-4.fc44.x86_64
+libicu	77.1-4.fc44.x86_64
+libicu78	78.3-2.fc44.remi.x86_64
+libicu-devel	77.1-4.fc44.x86_64
+libidn2	2.3.8-3.fc44.x86_64
+libidn2-devel	2.3.8-3.fc44.x86_64
+libijs	0.35-26.fc44.x86_64
+libimagequant	4.1.0-2.fc44.x86_64
+libimobiledevice	1.4.0-3.fc44.x86_64
+libimobiledevice-glue	1.3.2-1.fc44.x86_64
+libipt	2.1.2-4.fc44.x86_64
+libjpeg-turbo	3.1.3-1.fc44.x86_64
+libjxl	0.11.2-3.fc44.x86_64
+libkadm5	1.22.3-1.fc44.x86_64
+libksba	1.6.7-5.fc44.x86_64
+liblastlog2	2.41.6-1.fc44.x86_64
+liblc3	1.1.3-7.fc44.x86_64
+libldac	2.0.2.3-19.fc44.x86_64
+libldb	4.24.7-1.fc44.x86_64
+liblerc	4.3.0-1.fc44.x86_64
+libluv	1.51.0.2-2.fc44.x86_64
+libmaxminddb	1.14.1-1.fc44.x86_64
+libmd	1.3.0-1.fc44.x86_64
+libmnl	1.0.5-9.fc44.x86_64
+libmodplug	0.8.9.0-29.fc44.x86_64
+libmodulemd	2.15.4-1.fc44.x86_64
+libmount	2.41.6-1.fc44.x86_64
+libmpc	1.4.1-1.fc44.x86_64
+libndp	1.9-5.fc44.x86_64
+libnet	1.3-7.fc44.x86_64
+libnetfilter_conntrack	1.1.1-1.fc44.x86_64
+libnfnetlink	1.0.1-32.fc44.x86_64
+libnftnl	1.3.1-2.fc44.x86_64
+libnghttp2	1.68.0-5.fc44.x86_64
+libnghttp2-devel	1.68.0-5.fc44.x86_64
+libnghttp3	1.19.0-1.fc44.x86_64
+libnghttp3-devel	1.19.0-1.fc44.x86_64
+libnl3	3.12.0-3.fc44.x86_64
+libnotify	0.8.9-1.fc44.x86_64
+libnsl2	2.0.1-5.fc44.x86_64
+libogg	1.3.6-2.fc44.x86_64
+libomp	22.1.8-4.fc44.x86_64
+libomp-devel	22.1.8-4.fc44.x86_64
+libopenjph	0.25.3-3.fc44.x86_64
+libopenmpt	0.8.10-1.fc44.x86_64
+libosinfo	1.12.0-5.fc44.x86_64
+libpaper	2.1.1-10.fc44.x86_64
+libpcap	1.10.7-1.fc44.x86_64
+libpciaccess	0.16-17.fc44.x86_64
+libpipeline	1.5.8-4.fc44.x86_64
+libpkgconf	2.5.1-1.fc44.x86_64
+libplist	2.7.0-1.fc44.x86_64
+libpng	1.6.59-1.fc44.x86_64
+libproxy	0.5.12-2.fc44.x86_64
+libpsl	0.21.5-7.fc44.x86_64
+libpsl-devel	0.21.5-7.fc44.x86_64
+libpwquality	1.4.5-15.fc44.x86_64
+librabbitmq	0.18.1-1.fc44.x86_64
+librepo	1.22.0-1.fc44.x86_64
+librist	0.2.11-1.fc44.x86_64
+librsvg2	2.62.4-1.fc44.x86_64
+libsamplerate	0.2.2-12.fc44.x86_64
+libsbc	2.1-2.fc44.x86_64
+libseccomp	2.6.1-2.fc44.x86_64
+libselinux	3.11-2.fc44.x86_64
+libselinux-devel	3.11-2.fc44.x86_64
+libselinux-utils	3.11-2.fc44.x86_64
+libsemanage	3.11-1.fc44.x86_64
+libsepol	3.11-1.fc44.x86_64
+libsepol-devel	3.11-1.fc44.x86_64
+libserf	1.3.10-13.fc44.x86_64
+libSM	1.2.5-4.fc44.x86_64
+libsmartcols	2.41.6-1.fc44.x86_64
+libsmbclient	4.24.7-1.fc44.x86_64
+libsndfile	1.2.2-11.fc44.x86_64
+libsodium	1.0.22-1.fc44.x86_64
+libsolv	0.7.41-1.fc44.x86_64
+libsoup3	3.6.6-11.fc44.x86_64
+libssh	0.12.2-1.fc44.x86_64
+libssh2	1.11.1-9.fc44.x86_64
+libssh-config	0.12.2-1.fc44.noarch
+libssh-devel	0.12.2-1.fc44.x86_64
+libstdc++	16.2.1-3.fc44.x86_64
+libstdc++-devel	16.2.1-3.fc44.x86_64
+libstemmer	3.0.1-11.fc44.x86_64
+libswresample-free	8.1.3-3.fc44.x86_64
+libtalloc	2.4.4-1.fc44.x86_64
+libtasn1	4.21.0-1.fc44.x86_64
+libtdb	1.4.15-1.fc44.x86_64
+libtevent	0.17.1-4.fc44.x86_64
+libtextstyle	0.26-5.fc44.x86_64
+libthai	0.1.30-2.fc44.x86_64
+libtheora	1.1.1-41.fc44.x86_64
+libtiff	4.7.2-3.fc44.x86_64
+libtinysparql	3.11.1-1.fc44.x86_64
+libtirpc	1.3.8-0.fc44.x86_64
+libtool-ltdl	2.5.4-10.fc44.x86_64
+libtree-sitter	0.26.13-1.fc44.x86_64
+libudfread	1.2.0-3.fc44.x86_64
+libunistring	1.1-11.fc44.x86_64
+libunwind	1.8.3-4.fc44.x86_64
+libusb1	1.0.30-1.fc44.x86_64
+libusbmuxd	2.1.1-1.fc44.x86_64
+libutempter	1.2.1-20.fc44.x86_64
+libuuid	2.41.6-1.fc44.x86_64
+libuv	1.52.1-2.fc44.x86_64
+libva	2.23.0-3.fc44.x86_64
+libvdpau	1.5-11.fc44.x86_64
+libverto	0.3.2-12.fc44.x86_64
+libverto-devel	0.3.2-12.fc44.x86_64
+libvisual	0.4.2-4.fc44.x86_64
+libvmaf	3.0.0-5.fc44.x86_64
+libvorbis	1.3.7-14.fc44.x86_64
+libvpl	2.17.0-1.fc44.x86_64
+libvpx	1.15.0-5.fc44.x86_64
+libvterm	0.3.3-7.fc44.x86_64
+libwayland-client	1.26.0-1.fc44.x86_64
+libwayland-cursor	1.26.0-1.fc44.x86_64
+libwayland-egl	1.26.0-1.fc44.x86_64
+libwbclient	4.24.7-1.fc44.x86_64
+libwebp	1.6.0-3.fc44.x86_64
+libX11	1.8.13-3.fc44.x86_64
+libX11-common	1.8.13-3.fc44.noarch
+libX11-xcb	1.8.13-3.fc44.x86_64
+libXau	1.0.12-4.fc44.x86_64
+libxcb	1.17.0-7.fc44.x86_64
+libXcomposite	0.4.6-7.fc44.x86_64
+libxcrypt	4.5.2-3.fc44.x86_64
+libxcrypt-devel	4.5.2-3.fc44.x86_64
+libXcursor	1.2.3-4.fc44.x86_64
+libXdamage	1.1.6-7.fc44.x86_64
+libXext	1.3.6-5.fc44.x86_64
+libXfixes	6.0.1-7.fc44.x86_64
+libXft	2.3.8-10.fc44.x86_64
+libXi	1.8.3-1.fc44.x86_64
+libXinerama	1.1.5-10.fc44.x86_64
+libxkbcommon	1.13.1-2.fc44.x86_64
+libxml2	2.12.10-6.fc44.x86_64
+libxml2-devel	2.12.10-6.fc44.x86_64
+libXmu	1.2.1-5.fc44.x86_64
+libXpm	3.5.17-7.fc44.x86_64
+libXrandr	1.5.4-7.fc44.x86_64
+libXrender	0.9.12-4.fc44.x86_64
+libxshmfence	1.3.2-8.fc44.x86_64
+libxslt	1.1.43-6.fc44.x86_64
+libXt	1.3.1-4.fc44.x86_64
+libXtst	1.2.5-4.fc44.x86_64
+libXv	1.0.13-4.fc44.x86_64
+libXxf86vm	1.1.6-4.fc44.x86_64
+libyaml	0.2.5-18.fc44.x86_64
+libyuv	0-0.61.20260213git6067afd.fc44.x86_64
+libzip	1.12.1-1.fc44.remi.x86_64
+libzip-devel	1.12.1-1.fc44.remi.x86_64
+libzstd	1.6.0-1.fc44.x86_64
+libzstd-devel	1.6.0-1.fc44.x86_64
+lldb	22.1.8-4.fc44.x86_64
+llhttp	9.3.1-1.fc44.x86_64
+llvm-filesystem	22.1.8-4.fc44.x86_64
+llvm-libs	22.1.8-4.fc44.x86_64
+lmdb-libs	0.9.34-2.fc44.x86_64
+lm_sensors-libs	3.6.0-24.fc44.x86_64
+localsearch	3.11.2-1.fc44.x86_64
+logrotate	3.22.0-5.fc44.x86_64
+lpcnetfreedv	0.5-10.fc44.x86_64
+lsof	4.98.0-9.fc44.x86_64
+ltrace	0.8.1-2.fc44.x86_64
+lttng-ust	2.14.0-5.fc44.x86_64
+lua5.1-lpeg	1.1.0-7.fc44.x86_64
+luajit	2.1.1767980792-1.fc44.x86_64
+luajit2.1-luv	1.51.0.2-2.fc44.x86_64
+lua-libs	5.4.8-5.fc44.x86_64
+lz4-libs	1.10.0-4.fc44.x86_64
+lzo	2.10-16.fc44.x86_64
+m4	1.4.21-1.fc44.x86_64
+mailcap	2.1.54-10.fc44.noarch
+make	4.4.1-12.fc44.x86_64
+man-db	2.13.1-3.fc44.x86_64
+man-pages	6.13-3.fc44.noarch
+mariadb-connector-c	3.4.11-1.fc44.x86_64
+mariadb-connector-c-config	3.4.11-1.fc44.noarch
+mariadb-connector-c-devel	3.4.11-1.fc44.x86_64
+mariadb-connector-c-doc	3.4.11-1.fc44.noarch
+mesa-dri-drivers	26.2.8-1.fc44.x86_64
+mesa-filesystem	26.2.8-1.fc44.x86_64
+mesa-libEGL	26.2.8-1.fc44.x86_64
+mesa-libgbm	26.2.8-1.fc44.x86_64
+mesa-libGL	26.2.8-1.fc44.x86_64
+meson	1.11.2-2.fc44.noarch
+ModemManager-glib	1.24.2-3.fc44.x86_64
+mokutil	0.7.2-3.fc44.x86_64
+mpdecimal	4.0.1-3.fc44.x86_64
+mpfr	4.2.2-3.fc44.x86_64
+mpg123-libs	1.32.10-3.fc44.x86_64
+nano	8.7.1-2.fc44.x86_64
+nano-default-editor	8.7.1-2.fc44.noarch
+ncurses	6.6-1.fc44.x86_64
+ncurses-base	6.6-1.fc44.noarch
+ncurses-c++-libs	6.6-1.fc44.x86_64
+ncurses-devel	6.6-1.fc44.x86_64
+ncurses-libs	6.6-1.fc44.x86_64
+neovim	0.12.6-1.fc44.x86_64
+netavark	1.17.2-1.fc44.x86_64
+netpbm	11.13.00-2.fc44.x86_64
+nettle	3.10.1-3.fc44.x86_64
+net-tools	2.0-0.77.20160912git.fc44.x86_64
+NetworkManager	1.56.1-2.fc44.x86_64
+NetworkManager-libnm	1.56.1-2.fc44.x86_64
+nftables	1.1.6-2.fc44.x86_64
+nftables-services	1.1.6-2.fc44.noarch
+ngtcp2	1.22.1-1.fc44.x86_64
+ngtcp2-crypto-gnutls	1.22.1-1.fc44.x86_64
+ngtcp2-crypto-ossl	1.22.1-1.fc44.x86_64
+ngtcp2-crypto-ossl-devel	1.22.1-1.fc44.x86_64
+ngtcp2-devel	1.22.1-1.fc44.x86_64
+ninja-build	1.13.2-2.fc44.x86_64
+nmap-ncat	7.92-11.fc44.x86_64
+npth	1.8-4.fc44.x86_64
+nspr	4.41.0-1.fc44.x86_64
+nss	3.134.0-1.fc44.x86_64
+nss-softokn	3.134.0-1.fc44.x86_64
+nss-softokn-freebl	3.134.0-1.fc44.x86_64
+nss-sysinit	3.134.0-1.fc44.x86_64
+nss-util	3.134.0-1.fc44.x86_64
+numactl-libs	2.0.19-4.fc44.x86_64
+oniguruma	6.9.10-4.fc44.x86_64
+oniguruma-devel	6.9.10-4.fc44.x86_64
+openapv-libs	1.1.3.0-1.fc44.x86_64
+opencore-amr	0.1.6-10.fc44.x86_64
+openh264	2.6.0-3.fc44.x86_64
+openjpeg	2.5.4-5.fc44.x86_64
+openldap	2.6.16-1.fc44.x86_64
+openpgm	5.3.128-6.fc44.x86_64
+openssh	10.2p1-16.fc44.x86_64
+openssh-clients	10.2p1-16.fc44.x86_64
+openssl	3.5.9-1.fc44.x86_64
+openssl-devel	3.5.9-1.fc44.x86_64
+openssl-libs	3.5.9-1.fc44.x86_64
+opus	1.6-2.fc44.x86_64
+orc	0.4.41-3.fc44.x86_64
+osinfo-db	20251212-1.fc44.noarch
+osinfo-db-tools	1.12.0-5.fc44.x86_64
+p11-kit	0.26.6-1.fc44.x86_64
+p11-kit-trust	0.26.6-1.fc44.x86_64
+pam	1.7.2-2.fc44.x86_64
+pam-libs	1.7.2-2.fc44.x86_64
+pango	1.57.1-1.fc44.x86_64
+passt	0^20261002.gcba3570-1.fc44.x86_64
+passt-selinux	0^20261002.gcba3570-1.fc44.noarch
+patch	2.8-4.fc44.x86_64
+patchutils	0.4.4-3.fc44.x86_64
+pciutils	3.15.0-1.fc44.x86_64
+pciutils-libs	3.15.0-1.fc44.x86_64
+pcre2	10.49-1.fc44.x86_64
+pcre2-devel	10.49-1.fc44.x86_64
+pcre2-syntax	10.49-1.fc44.noarch
+pcre2-utf16	10.49-1.fc44.x86_64
+pcre2-utf32	10.49-1.fc44.x86_64
+perl-AutoLoader	5.74-525.fc44.noarch
+perl-B	1.89-525.fc44.x86_64
+perl-base	2.27-525.fc44.noarch
+perl-Carp	1.54-521.fc44.noarch
+perl-Class-Struct	0.68-525.fc44.noarch
+perl-constant	1.33-522.fc44.noarch
+perl-Data-Dumper	2.192-523.fc44.x86_64
+perl-Digest	1.20-521.fc44.noarch
+perl-Digest-MD5	2.59-521.fc44.x86_64
+perl-DynaLoader	1.57-525.fc44.x86_64
+perl-Encode	3.21-521.fc44.x86_64
+perl-Errno	1.38-525.fc44.x86_64
+perl-Error	0.17030-3.fc44.noarch
+perl-Exporter	5.79-521.fc44.noarch
+perl-Fcntl	1.20-525.fc44.x86_64
+perl-File-Basename	2.86-525.fc44.noarch
+perl-File-Compare	1.100.800-525.fc44.noarch
+perl-File-Copy	2.41-525.fc44.noarch
+perl-File-Find	1.44-525.fc44.noarch
+perl-FileHandle	2.05-525.fc44.noarch
+perl-File-Path	2.18-522.fc44.noarch
+perl-File-stat	1.14-525.fc44.noarch
+perl-File-Temp	0.231.200-2.fc44.noarch
+perl-Getopt-Long	2.58-521.fc44.noarch
+perl-Getopt-Std	1.14-525.fc44.noarch
+perl-Git	2.56.1-1.fc44.noarch
+perl-HTTP-Tiny	0.096-1.fc44.noarch
+perl-if	0.61.000-525.fc44.noarch
+perl-interpreter	5.42.3-525.fc44.x86_64
+perl-IO	1.55-525.fc44.x86_64
+perl-IO-Socket-IP	0.43-522.fc44.noarch
+perl-IO-Socket-SSL	2.098-2.fc44.noarch
+perl-IPC-Open3	1.24-525.fc44.noarch
+perl-lib	0.65-525.fc44.x86_64
+perl-libnet	3.17-1.fc44.noarch
+perl-libs	5.42.3-525.fc44.x86_64
+perl-locale	1.13-525.fc44.noarch
+perl-MIME-Base32	1.303-25.fc44.noarch
+perl-MIME-Base64	3.16-521.fc44.x86_64
+perl-mro	1.29-525.fc44.x86_64
+perl-NDBM_File	1.18-525.fc44.x86_64
+perl-Net-SSLeay	1.94-12.fc44.x86_64
+perl-overload	1.40-525.fc44.noarch
+perl-overloading	0.02-525.fc44.noarch
+perl-parent	0.244-521.fc44.noarch
+perl-PathTools	3.94-521.fc44.x86_64
+perl-Pod-Escapes	1.07-521.fc44.noarch
+perl-podlators	6.0.2-522.fc44.noarch
+perl-Pod-Perldoc	3.28.01-522.fc44.noarch
+perl-Pod-Simple	3.47-4.fc44.noarch
+perl-Pod-Usage	2.05-521.fc44.noarch
+perl-POSIX	2.23-525.fc44.x86_64
+perl-Scalar-List-Utils	1.70-2.fc44.x86_64
+perl-SelectSaver	1.02-525.fc44.noarch
+perl-Socket	2.043-1.fc44.x86_64
+perl-Storable	3.37-522.fc44.x86_64
+perl-Symbol	1.09-525.fc44.noarch
+perl-Term-ANSIColor	5.01-522.fc44.noarch
+perl-Term-Cap	1.18-521.fc44.noarch
+perl-TermReadKey	2.38-27.fc44.x86_64
+perl-Text-ParseWords	3.31-521.fc44.noarch
+perl-Text-Tabs+Wrap	2024.001-521.fc44.noarch
+perl-Thread-Queue	3.14-521.fc44.noarch
+perl-threads	2.43-521.fc44.x86_64
+perl-threads-shared	1.70-521.fc44.x86_64
+perl-Time-HiRes	1.9778-521.fc44.x86_64
+perl-Time-Local	1.350-521.fc44.noarch
+perl-Unicode-Normalize	1.32-521.fc44.x86_64
+perl-URI	5.36-1.fc44.noarch
+perl-vars	1.05-525.fc44.noarch
+pipewire	1.6.12-1.fc44.x86_64
+pipewire-alsa	1.6.12-1.fc44.x86_64
+pipewire-jack-audio-connection-kit	1.6.12-1.fc44.x86_64
+pipewire-jack-audio-connection-kit-libs	1.6.12-1.fc44.x86_64
+pipewire-libs	1.6.12-1.fc44.x86_64
+pipewire-plugin-libcamera	1.6.12-1.fc44.x86_64
+pipewire-pulseaudio	1.6.12-1.fc44.x86_64
+pixman	0.46.2-3.fc44.x86_64
+pkgconf	2.5.1-1.fc44.x86_64
+pkgconf-m4	2.5.1-1.fc44.noarch
+pkgconf-pkg-config	2.5.1-1.fc44.x86_64
+podman	5.8.9-1.fc44.x86_64
+podman-compose	1.6.0-1.fc44.noarch
+podman-sequoia	0.3.2-2.fc44.x86_64
+policycoreutils	3.11-2.fc44.x86_64
+polkit	127-2.fc44.2.x86_64
+polkit-libs	127-2.fc44.2.x86_64
+polkit-pkla-compat	0.1-32.fc44.x86_64
+poppler	26.01.0-6.fc44.x86_64
+poppler-data	0.4.11-11.fc44.noarch
+poppler-glib	26.01.0-6.fc44.x86_64
+popt	1.19-10.fc44.x86_64
+postgresql	18.6-1.fc44.x86_64
+postgresql-private-libs	18.6-1.fc44.x86_64
+procps-ng	4.0.6-1.fc44.x86_64
+protobuf-c	1.5.2-2.fc44.x86_64
+psmisc	23.7-7.fc44.x86_64
+publicsuffix-list	20260116-1.fc44.noarch
+publicsuffix-list-dafsa	20260116-1.fc44.noarch
+pulseaudio-libs	17.0-9.fc44.x86_64
+pulseaudio-utils	17.0-9.fc44.x86_64
+python3	3.14.10-2.fc44.x86_64
+python3-click	8.3.3-1.fc44.noarch
+python3-dateutil	2.9.0.post0-7.fc44.noarch
+python3-dbus	1.4.0-9.fc44.x86_64
+python3-devel	3.14.10-2.fc44.x86_64
+python3-distlib	0.4.0-5.fc44.noarch
+python3-distro	1.9.0-11.fc44.noarch
+python3-dnf	4.24.0-3.fc44.noarch
+python3-dnf-plugins-core	4.10.1-9.fc44.noarch
+python3-dotenv	1.2.2-1.fc44.noarch
+python3-dotenv+cli	1.2.2-1.fc44.noarch
+python3-filelock	3.15.4-11.fc44.noarch
+python3-hawkey	0.76.0-1.fc44.x86_64
+python3-html2text	2025.4.15-6.fc44.noarch
+python3-libcomps	0.1.25-1.fc44.x86_64
+python3-libdnf	0.76.0-1.fc44.x86_64
+python3-libs	3.14.10-2.fc44.x86_64
+python3-lldb	22.1.8-4.fc44.x86_64
+python3-pip	26.0.1-3.fc44.noarch
+python3-platformdirs	4.9.1-1.fc44.noarch
+python3-pyyaml	6.0.3-3.fc44.x86_64
+python3-rpm	6.0.2-1.fc44.x86_64
+python3-six	1.17.0-8.fc44.noarch
+python3-systemd	235-18.fc44.x86_64
+python3-unbound	1.26.2-1.fc44.x86_64
+python3-virtualenv	20.35.4-4.fc44.noarch
+python-pip-wheel	26.0.1-3.fc44.noarch
+python-setuptools-wheel	80.10.2-3.fc44.noarch
+python-unversioned-command	3.14.10-2.fc44.noarch
+qemu-user-static	10.2.2-1.fc44.x86_64
+qemu-user-static-aarch64	10.2.2-1.fc44.x86_64
+qemu-user-static-alpha	10.2.2-1.fc44.x86_64
+qemu-user-static-arm	10.2.2-1.fc44.x86_64
+qemu-user-static-hexagon	10.2.2-1.fc44.x86_64
+qemu-user-static-hppa	10.2.2-1.fc44.x86_64
+qemu-user-static-loongarch64	10.2.2-1.fc44.x86_64
+qemu-user-static-m68k	10.2.2-1.fc44.x86_64
+qemu-user-static-microblaze	10.2.2-1.fc44.x86_64
+qemu-user-static-mips	10.2.2-1.fc44.x86_64
+qemu-user-static-or1k	10.2.2-1.fc44.x86_64
+qemu-user-static-ppc	10.2.2-1.fc44.x86_64
+qemu-user-static-riscv	10.2.2-1.fc44.x86_64
+qemu-user-static-s390x	10.2.2-1.fc44.x86_64
+qemu-user-static-sh4	10.2.2-1.fc44.x86_64
+qemu-user-static-sparc	10.2.2-1.fc44.x86_64
+qemu-user-static-x86	10.2.2-1.fc44.x86_64
+qemu-user-static-xtensa	10.2.2-1.fc44.x86_64
+qrencode-libs	4.1.1-12.fc44.x86_64
+rav1e-libs	0.8.1-3.fc44.x86_64
+rdma-core-common	61.1^20260812git975bdaf-1.fc44.noarch
+readline	8.3-4.fc44.x86_64
+readline-devel	8.3-4.fc44.x86_64
+remi-release	44-1.fc44.remi.noarch
+rhash	1.4.5-4.fc44.x86_64
+ripgrep	15.2.0-1.fc44.x86_64
+rocm-smi	7.1.1-4.fc44.x86_64
+rpm	6.0.2-1.fc44.x86_64
+rpm-build-libs	6.0.2-1.fc44.x86_64
+rpm-libs	6.0.2-1.fc44.x86_64
+rpm-plugin-selinux	6.0.2-1.fc44.x86_64
+rpm-plugin-systemd-inhibit	6.0.2-1.fc44.x86_64
+rpm-sequoia	1.10.3-2.fc44.x86_64
+rpm-sign-libs	6.0.2-1.fc44.x86_64
+rsync	3.5.2-2.fc44.x86_64
+rtkit	0.11-70.fc44.x86_64
+rust	1.100.0-1.fc44.x86_64
+rust-std-static	1.100.0-1.fc44.x86_64
+samba-client-libs	4.24.7-1.fc44.x86_64
+samba-common	4.24.7-1.fc44.noarch
+samba-core-libs	4.24.7-1.fc44.x86_64
+samba-ndr-libs	4.24.7-1.fc44.x86_64
+sdbus-cpp	2.2.1-2.fc44.x86_64
+sed	4.9-7.fc44.x86_64
+selinux-policy	44.12-1.fc44.noarch
+selinux-policy-targeted	44.12-1.fc44.noarch
+setup	2.15.0-28.fc44.noarch
+shadow-utils	4.19.0-7.fc44.x86_64
+shadow-utils-subid	4.19.0-7.fc44.x86_64
+shared-mime-info	2.4-3.fc44.x86_64
+ShellCheck	0.11.0-4.fc44.x86_64
+snappy	1.2.2-4.fc44.x86_64
+sound-theme-freedesktop	0.8-31.fc44.noarch
+source-highlight	3.1.9-27.fc44.x86_64
+soxr	0.1.3-21.fc44.x86_64
+spandsp	0.0.6-22.fc44.x86_64
+spdlog	1.15.3-4.fc44.x86_64
+speex	1.2.0-21.fc44.x86_64
+spirv-tools-libs	2026.1-1.fc44.x86_64
+sqlite	3.51.2-3.fc44.x86_64
+sqlite-devel	3.51.2-3.fc44.x86_64
+sqlite-libs	3.51.2-3.fc44.x86_64
+srt-libs	1.5.7-1.fc44.x86_64
+strace	7.3-1.fc44.x86_64
+subversion	1.15.0-2.fc44.x86_64
+subversion-libs	1.15.0-2.fc44.x86_64
+sudo	1.9.17-10.p2.fc44.x86_64
+sudo-python-plugin	1.9.17-10.p2.fc44.x86_64
+svt-av1-libs	3.1.2-2.fc44.x86_64
+symlinks	1.7-14.fc44.x86_64
+systemd	259.10-1.fc44.x86_64
+systemd-libs	259.10-1.fc44.x86_64
+systemd-networkd	259.10-1.fc44.x86_64
+systemd-pam	259.10-1.fc44.x86_64
+systemd-resolved	259.10-1.fc44.x86_64
+systemd-shared	259.10-1.fc44.x86_64
+systemd-standalone-sysusers	259.10-1.fc44.x86_64
+systemd-udev	259.10-1.fc44.x86_64
+systemtap	5.6-1.fc44.x86_64
+systemtap-client	5.6-1.fc44.x86_64
+systemtap-devel	5.6-1.fc44.x86_64
+systemtap-runtime	5.6-1.fc44.x86_64
+tar	1.35-9.fc44.x86_64
+tbb	2022.3.0-3.fc44.x86_64
+tcpdump	4.99.6-3.fc44.x86_64
+time	1.9-28.fc44.x86_64
+tinysparql	3.11.1-1.fc44.x86_64
+tmux	3.8-2.fc44.x86_64
+totem-pl-parser	3.26.7-1.fc44.x86_64
+tpm2-tss	4.1.7-1.fc44.x86_64
+traceroute	2.1.6-4.fc44.x86_64
+tree	2.2.1-4.fc44.x86_64
+tree-sitter-cli	0.26.11-1.fc44.x86_64
+twolame-libs	0.4.0-9.fc44.x86_64
+tzdata	2026f-1.fc44.noarch
+uchardet	0.0.8-10.fc44.x86_64
+unbound-anchor	1.26.2-1.fc44.x86_64
+unbound-libs	1.26.2-1.fc44.x86_64
+unibilium	2.1.4-1.fc44.x86_64
+unzip	6.0-69.fc44.x86_64
+upower	1.91.5-1.fc44.x86_64
+upower-libs	1.91.5-1.fc44.x86_64
+urw-base35-bookman-fonts	20200910-27.fc44.noarch
+urw-base35-c059-fonts	20200910-27.fc44.noarch
+urw-base35-d050000l-fonts	20200910-27.fc44.noarch
+urw-base35-fonts	20200910-27.fc44.noarch
+urw-base35-fonts-common	20200910-27.fc44.noarch
+urw-base35-gothic-fonts	20200910-27.fc44.noarch
+urw-base35-nimbus-mono-ps-fonts	20200910-27.fc44.noarch
+urw-base35-nimbus-roman-fonts	20200910-27.fc44.noarch
+urw-base35-nimbus-sans-fonts	20200910-27.fc44.noarch
+urw-base35-p052-fonts	20200910-27.fc44.noarch
+urw-base35-standard-symbols-ps-fonts	20200910-27.fc44.noarch
+urw-base35-z003-fonts	20200910-27.fc44.noarch
+usbmuxd	1.1.1^20251205git3ded00c-1.fc44.x86_64
+usbutils	019-2.fc44.x86_64
+utf8proc	2.11.3-2.fc44.x86_64
+util-linux	2.41.6-1.fc44.x86_64
+util-linux-core	2.41.6-1.fc44.x86_64
+valgrind	3.27.1-1.fc44.x86_64
+valgrind-docs	3.27.1-1.fc44.x86_64
+valgrind-gdb	3.27.1-1.fc44.x86_64
+valgrind-scripts	3.27.1-1.fc44.x86_64
+vim-common	9.2.1302-3.fc44.noarch
+vim-data	9.2.1302-3.fc44.noarch
+vim-enhanced	9.2.1302-3.fc44.x86_64
+vim-filesystem	9.2.1302-3.fc44.noarch
+vim-minimal	9.2.1302-3.fc44.x86_64
+vo-amrwbenc	0.1.3-24.fc44.x86_64
+webrtc-audio-processing	2.1-5.fc44.x86_64
+wget2	2.3.0-3.fc44.x86_64
+wget2-libs	2.3.0-3.fc44.x86_64
+wget2-wget	2.3.0-3.fc44.x86_64
+which	2.25-1.fc44.x86_64
+whois	5.6.6-1.fc44.x86_64
+whois-nls	5.6.6-1.fc44.noarch
+wireplumber	0.5.19-1.fc44.x86_64
+wireplumber-libs	0.5.19-1.fc44.x86_64
+wl-clipboard	2.2.1^git20251124.e808203-2.fc44.x86_64
+wsl-setup	1.0.1-16.fc44.noarch
+xapian-core-libs	1.4.30-2.fc44.x86_64
+xclip	0.13-26.git11cba61.fc44.x86_64
+xdg-desktop-portal	1.22.1-1.fc44.x86_64
+xdg-desktop-portal-gtk	1.15.3-3.fc44.x86_64
+xdg-utils	1.2.1-5.fc44.noarch
+xevd-libs	0.5.0-6.fc44.x86_64
+xeve-libs	0.5.1-6.fc44.x86_64
+xeyes	1.3.0-7.fc44.x86_64
+xkeyboard-config	2.47-1.fc44.noarch
+xml-common	0.6.3-68.fc44.noarch
+xprop	1.2.8-5.fc44.x86_64
+xsel	1.2.1-10.fc44.x86_64
+xvidcore	1.3.7-19.fc44.x86_64
+xxd	9.2.1302-3.fc44.x86_64
+xxhash-libs	0.8.4-2.fc44.x86_64
+xz	5.8.2-2.fc44.x86_64
+xz-devel	5.8.2-2.fc44.x86_64
+xz-libs	5.8.2-2.fc44.x86_64
+yq	4.53.3-1.fc44.x86_64
+yyjson	0.12.0-2.fc44.x86_64
+zchunk-libs	1.5.4-1.fc44.x86_64
+zeromq	4.3.5-22.fc43.x86_64
+zip	3.0-45.fc44.x86_64
+zlib-ng-compat	2.3.3-3.fc44.x86_64
+zlib-ng-compat-devel	2.3.3-3.fc44.x86_64
+zoxide	0.9.8-2.fc44.x86_64
+zram-generator	1.2.1-5.fc44.x86_64
+zram-generator-defaults	1.2.1-5.fc44.noarch
+zsh	5.9-21.fc44.x86_64
+zstd	1.6.0-1.fc44.x86_64
+zvbi	0.2.46-1.fc44.x86_64
+
+==========================================
+ PAQUETES DNF
+==========================================
+7zip.x86_64                                    26.06-1.fc44                           updates
+aardvark-dns.x86_64                            2:1.17.1-1.fc44                        updates
+abattis-cantarell-vf-fonts.noarch              0.301-17.fc44                          fedora
+abseil-cpp.x86_64                              20260107.1-1.fc44                      fedora
+acl.x86_64                                     2.4.0-1.fc44                           updates
+adobe-mappings-cmap-deprecated.noarch          20231115-5.fc44                        fedora
+adobe-mappings-cmap.noarch                     20231115-5.fc44                        fedora
+adobe-mappings-pdf.noarch                      20190401-12.fc44                       fedora
+adwaita-cursor-theme.noarch                    50.0-1.fc44                            fedora
+adwaita-icon-theme-legacy.noarch               46.2-7.fc44                            fedora
+adwaita-icon-theme.noarch                      50.0-1.fc44                            fedora
+adwaita-mono-fonts.noarch                      50.0-1.fc44                            fedora
+adwaita-sans-fonts.noarch                      50.0-1.fc44                            fedora
+alsa-lib.x86_64                                1.2.16.1-1.fc44                        updates
+alsa-plugins-pulseaudio.x86_64                 1.2.12-7.fc44                          fedora
+alsa-ucm.noarch                                1.2.16.1-1.fc44                        updates
+alsa-utils.x86_64                              1.2.16-1.fc44                          updates
+alternatives.x86_64                            1.33-5.fc44                            7221a019451b480f9da29ab1278980ef
+apr-util-lmdb.x86_64                           1.6.5-1.fc44                           updates
+apr-util-openssl.x86_64                        1.6.5-1.fc44                           updates
+apr-util.x86_64                                1.6.5-1.fc44                           updates
+apr.x86_64                                     1.7.6-5.fc44                           fedora
+aribb24.x86_64                                 1.0.3^20160216git5e9be27-5.fc44        fedora
+atk.x86_64                                     2.60.7-1.fc44                          updates
+at-spi2-atk.x86_64                             2.60.7-1.fc44                          updates
+at-spi2-core.x86_64                            2.60.7-1.fc44                          updates
+attr.x86_64                                    2.6.0-1.fc44                           updates
+audit-libs.x86_64                              4.2.1-1.fc44                           updates
+authselect-libs.x86_64                         1.7.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+authselect.x86_64                              1.7.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+autoconf.noarch                                2.72-10.fc44                           fedora
+automake.noarch                                1.18.1-4.fc44                          fedora
+avahi-glib.x86_64                              0.9~rc2-8.fc44                         fedora
+avahi-libs.x86_64                              0.9~rc2-8.fc44                         fedora
+bash-color-prompt.noarch                       0.7.1-3.fc44                           7221a019451b480f9da29ab1278980ef
+bash-completion.noarch                         1:2.17-2.fc44                          7221a019451b480f9da29ab1278980ef
+bash.x86_64                                    5.3.9-3.fc44                           7221a019451b480f9da29ab1278980ef
+bat.x86_64                                     0.26.1-4.fc44                          updates
+bind-libs.x86_64                               32:9.18.51^git20261102.973d8646-3.fc44 updates
+bind-utils.x86_64                              32:9.18.51^git20261102.973d8646-3.fc44 updates
+binutils.x86_64                                2.46.1-1.fc44                          updates
+bluez-libs.x86_64                              5.88-1.fc44                            updates
+boost-atomic.x86_64                            1.90.0-7.fc44                          fedora
+boost-chrono.x86_64                            1.90.0-7.fc44                          fedora
+boost-container.x86_64                         1.90.0-7.fc44                          fedora
+boost-date-time.x86_64                         1.90.0-7.fc44                          fedora
+boost-filesystem.x86_64                        1.90.0-7.fc44                          fedora
+boost-regex.x86_64                             1.90.0-7.fc44                          fedora
+boost-thread.x86_64                            1.90.0-7.fc44                          fedora
+brotli-devel.x86_64                            1.2.1-1.fc44                           updates
+brotli.x86_64                                  1.2.1-1.fc44                           updates
+btop.x86_64                                    1.4.7-1.fc44                           updates
+bubblewrap.x86_64                              0.12.0-1.fc44                          updates
+bzip2-devel.x86_64                             1.0.8-23.fc44                          fedora
+bzip2-libs.x86_64                              1.0.8-23.fc44                          7221a019451b480f9da29ab1278980ef
+bzip2.x86_64                                   1.0.8-23.fc44                          7221a019451b480f9da29ab1278980ef
+ca-certificates.noarch                         2026.2.92_v9.0.319-2.fc44              updates
+cairo-gobject.x86_64                           1.18.6-1.fc44                          updates
+cairo.x86_64                                   1.18.6-1.fc44                          updates
+cargo.x86_64                                   1.100.0-1.fc44                         updates
+catatonit.x86_64                               0.2.1-5.fc44                           fedora
+cdparanoia-libs.x86_64                         10.2-50.fc44                           fedora
+chafa-libs.x86_64                              1.18.3-1.fc44                          updates
+chafa.x86_64                                   1.18.3-1.fc44                          updates
+cjson.x86_64                                   1.7.19-1.fc44                          updates
+clang-libs.x86_64                              22.1.8-4.fc44                          updates
+clang-resource-filesystem.x86_64               22.1.8-4.fc44                          updates
+clang.x86_64                                   22.1.8-4.fc44                          updates
+cmake-data.noarch                              4.3.0-1.fc44                           fedora
+cmake-filesystem.x86_64                        4.3.0-1.fc44                           fedora
+cmake.x86_64                                   4.3.0-1.fc44                           fedora
+codec2.x86_64                                  1.2.0-9.fc44                           fedora
+colord-libs.x86_64                             1.4.8-4.fc44                           fedora
+compat-lua-libs.x86_64                         5.1.5-31.fc44                          fedora
+compiler-rt.x86_64                             22.1.8-4.fc44                          updates
+composefs-libs.x86_64                          1.0.8-5.fc44                           fedora
+composefs.x86_64                               1.0.8-5.fc44                           fedora
+conmon.x86_64                                  2:2.2.1-2.fc44                         fedora
+containerd.io.x86_64                           2.4.2-4.fc44                           docker-ce-stable
+containers-common-extra.noarch                 5:0.67.2-1.fc44                        updates
+containers-common.noarch                       5:0.67.2-1.fc44                        updates
+container-selinux.noarch                       4:2.251.0-1.fc44                       updates
+coreutils-common.x86_64                        9.10-5.fc44                            updates
+coreutils.x86_64                               9.10-5.fc44                            updates
+cpp.x86_64                                     16.2.1-3.fc44                          updates
+cracklib-dicts.x86_64                          2.10.3-1.fc44                          updates
+cracklib.x86_64                                2.10.3-1.fc44                          updates
+criu-libs.x86_64                               4.3.1-1.fc44                           updates
+criu.x86_64                                    4.3.1-1.fc44                           updates
+crun.x86_64                                    1.30-1.fc44                            updates
+crypto-policies.noarch                         20251128-3.git19878fe.fc44             7221a019451b480f9da29ab1278980ef
+cryptsetup-libs.x86_64                         2.8.9-1.fc44                           updates
+ctags.x86_64                                   6.2.1-3.fc44                           fedora
+cups-filesystem.noarch                         1:2.4.19-3.fc44                        updates
+cups-libs.x86_64                               1:2.4.19-3.fc44                        updates
+curl.x86_64                                    8.18.0-14.fc44                         updates
+cyrus-sasl-lib.x86_64                          2.1.28-35.fc44                         7221a019451b480f9da29ab1278980ef
+dbus-broker.x86_64                             37-8.fc44                              7221a019451b480f9da29ab1278980ef
+dbus-common.noarch                             1:1.16.4-2.fc44                        updates
+dbus-libs.x86_64                               1:1.16.4-2.fc44                        updates
+dbus.x86_64                                    1:1.16.4-2.fc44                        updates
+dconf.x86_64                                   0.49.0-5.fc44                          fedora
+default-editor.noarch                          8.7.1-2.fc44                           updates
+default-fonts-core-sans.noarch                 4.3-1.fc44                             fedora
+desktop-file-utils.x86_64                      0.28-5.fc44                            fedora
+device-mapper-libs.x86_64                      1.02.212-2.fc44                        7221a019451b480f9da29ab1278980ef
+device-mapper.x86_64                           1.02.212-2.fc44                        7221a019451b480f9da29ab1278980ef
+diffstat.x86_64                                1.69-1.fc44                            updates
+diffutils.x86_64                               3.12-5.fc44                            7221a019451b480f9da29ab1278980ef
+dnf5-plugins.x86_64                            5.4.8.0-2.fc44                         updates
+dnf5.x86_64                                    5.4.8.0-2.fc44                         updates
+dnf-data.noarch                                4.24.0-3.fc44                          fedora
+dnf-plugins-core.noarch                        4.10.1-9.fc44                          fedora
+dns-root-data.noarch                           2026260100-2.fc44                      7221a019451b480f9da29ab1278980ef
+docker-buildx-plugin.x86_64                    0.39.1-1.fc44                          docker-ce-stable
+docker-ce-cli.x86_64                           1:29.10.1-1.fc44                       docker-ce-stable
+docker-ce-rootless-extras.x86_64               29.10.1-1.fc44                         docker-ce-stable
+docker-ce.x86_64                               3:29.10.1-1.fc44                       docker-ce-stable
+docker-compose-plugin.x86_64                   5.8.1-1.fc44                           docker-ce-stable
+doxygen.x86_64                                 2:1.16.1-3.fc44                        fedora
+duktape.x86_64                                 2.7.0-11.fc44                          fedora
+dyninst.x86_64                                 13.0.0-9.fc44                          fedora
+ed.x86_64                                      1.22.5-2.fc44                          fedora
+efivar-libs.x86_64                             39-12.fc44                             fedora
+elfutils-debuginfod-client-devel.x86_64        0.197-1.fc44                           updates
+elfutils-debuginfod-client.x86_64              0.197-1.fc44                           updates
+elfutils-default-yama-scope.noarch             0.197-1.fc44                           updates
+elfutils-devel.x86_64                          0.197-1.fc44                           updates
+elfutils-libelf-devel.x86_64                   0.197-1.fc44                           updates
+elfutils-libelf.x86_64                         0.197-1.fc44                           updates
+elfutils-libs.x86_64                           0.197-1.fc44                           updates
+emacs-filesystem.x86_64                        1:30.2-2.fc44                          fedora
+exempi.x86_64                                  2.6.4-9.fc44                           fedora
+exiv2-libs.x86_64                              0.28.9-1.fc44                          updates
+exiv2.x86_64                                   0.28.9-1.fc44                          updates
+expat.x86_64                                   2.9.0-1.fc44                           updates
+eza.x86_64                                     0.23.5-1.fc44                          updates
+fastfetch.x86_64                               2.68.1-1.fc44                          updates
+fd-find.x86_64                                 10.5.2-1.fc44                          updates
+fdk-aac-free.x86_64                            2.0.3-2.fc44                           fedora
+fedora-gpg-keys.noarch                         44-2                                   updates
+fedora-logos.noarch                            42.0.1-3.fc44                          7221a019451b480f9da29ab1278980ef
+fedora-release-common.noarch                   44-18                                  updates
+fedora-release-container.noarch                44-18                                  updates
+fedora-release-identity-wsl.noarch             44-18                                  updates
+fedora-release-wsl.noarch                      44-18                                  updates
+fedora-repos.noarch                            44-2                                   updates
+fftw-libs-single.x86_64                        3.3.10-17.fc44                         fedora
+file-libs.x86_64                               5.48-2.fc44                            updates
+filesystem.x86_64                              3.18-52.fc44                           7221a019451b480f9da29ab1278980ef
+file.x86_64                                    5.48-2.fc44                            updates
+findutils.x86_64                               1:4.10.0-7.fc44                        7221a019451b480f9da29ab1278980ef
+flac-libs.x86_64                               1.5.0-8.fc44                           fedora
+fmt.x86_64                                     11.2.0-4.fc44                          7221a019451b480f9da29ab1278980ef
+fontconfig.x86_64                              2.17.0-5.fc44                          updates
+fonts-filesystem.noarch                        1:5.0.0-2.fc44                         fedora
+freetype.x86_64                                2.14.3-1.fc44                          updates
+fribidi.x86_64                                 1.0.18-1.fc44                          updates
+fstrm.x86_64                                   0.6.1-14.fc44                          7221a019451b480f9da29ab1278980ef
+fuse3-libs.x86_64                              3.18.3-1.fc44                          updates
+fuse3.x86_64                                   3.18.3-1.fc44                          updates
+fuse-common.x86_64                             3.18.3-1.fc44                          updates
+fuse-overlayfs.x86_64                          1.17-1.fc44                            updates
+fzf.x86_64                                     0.75.0-2.fc44                          updates
+game-music-emu.x86_64                          0.6.4-3.fc44                           fedora
+gawk-all-langpacks.x86_64                      5.3.2-3.fc44                           fedora
+gawk.x86_64                                    5.3.2-3.fc44                           fedora
+gcc-c++.x86_64                                 16.2.1-3.fc44                          updates
+gcc.x86_64                                     16.2.1-3.fc44                          updates
+gdb-headless.x86_64                            18.1-1.fc44                            updates
+gdbm-libs.x86_64                               1:1.23-11.fc44                         7221a019451b480f9da29ab1278980ef
+gdbm.x86_64                                    1:1.23-11.fc44                         7221a019451b480f9da29ab1278980ef
+gdb.x86_64                                     18.1-1.fc44                            updates
+gdk-pixbuf2.x86_64                             2.44.6^really2.44.4-3.fc44             updates
+gd.x86_64                                      2.3.3-21.fc44                          fedora
+geoclue2.x86_64                                2.8.2-1.fc44                           updates
+gettext-common-devel.noarch                    0.26-5.fc44                            updates
+gettext-devel.x86_64                           0.26-5.fc44                            updates
+gettext-envsubst.x86_64                        0.26-5.fc44                            updates
+gettext-libs.x86_64                            0.26-5.fc44                            updates
+gettext-runtime.x86_64                         0.26-5.fc44                            updates
+gettext.x86_64                                 0.26-5.fc44                            updates
+giflib.x86_64                                  6.1.3-2.fc44                           updates
+git-core-doc.noarch                            2.56.1-1.fc44                          updates
+git-core.x86_64                                2.56.1-1.fc44                          updates
+git-delta.x86_64                               0.20.1-1.fc44                          updates
+git.x86_64                                     2.56.1-1.fc44                          updates
+glib2.x86_64                                   2.88.4-1.fc44                          updates
+glibc-common.x86_64                            2.43-9.fc44                            updates
+glibc-devel.x86_64                             2.43-9.fc44                            updates
+glibc-gconv-extra.i686                         2.43-9.fc44                            updates
+glibc-gconv-extra.x86_64                       2.43-9.fc44                            updates
+glibc.i686                                     2.43-9.fc44                            updates
+glibc-langpack-en.x86_64                       2.43-9.fc44                            updates
+glibc-minimal-langpack.x86_64                  2.43-9.fc44                            updates
+glibc.x86_64                                   2.43-9.fc44                            updates
+glib-networking.x86_64                         2.80.1-8.fc44                          updates
+glycin-libs.x86_64                             2.1.5-1.fc44                           updates
+glycin-loaders.x86_64                          2.1.5-1.fc44                           updates
+gmp.x86_64                                     1:6.3.0-5.fc44                         7221a019451b480f9da29ab1278980ef
+gnulib-l10n.noarch                             20241231-2.fc44                        7221a019451b480f9da29ab1278980ef
+gnupg2-dirmngr.x86_64                          2.4.9-16.fc44                          updates
+gnupg2-gpg-agent.x86_64                        2.4.9-16.fc44                          updates
+gnupg2-gpgconf.x86_64                          2.4.9-16.fc44                          updates
+gnupg2-keyboxd.x86_64                          2.4.9-16.fc44                          updates
+gnupg2-verify.x86_64                           2.4.9-16.fc44                          updates
+gnupg2.x86_64                                  2.4.9-16.fc44                          updates
+gnutls-dane.x86_64                             3.8.13-1.fc44                          updates
+gnutls.x86_64                                  3.8.13-1.fc44                          updates
+gobject-introspection.x86_64                   1.86.0-3.fc44                          fedora
+google-droid-sans-fonts.noarch                 20200215-24.fc44                       fedora
+google-noto-fonts-common.noarch                20251201-2.fc44                        fedora
+google-noto-sans-vf-fonts.noarch               20251201-2.fc44                        fedora
+gpgmepp.x86_64                                 2.0.1-5.fc44                           updates
+gpgme.x86_64                                   2.0.1-5.fc44                           updates
+gpm-libs.x86_64                                1.20.7-53.fc44                         fedora
+graphene.x86_64                                1.10.8-4.fc44                          fedora
+graphite2.x86_64                               1.3.14-20.fc44                         fedora
+graphviz-libs.x86_64                           14.1.4-2.fc44                          updates
+graphviz.x86_64                                14.1.4-2.fc44                          updates
+grep.x86_64                                    3.12-3.fc44                            7221a019451b480f9da29ab1278980ef
+groff-base.x86_64                              1.23.0-12.fc44                         7221a019451b480f9da29ab1278980ef
+gsettings-desktop-schemas.x86_64               50.1-1.fc44                            updates
+gsm.x86_64                                     1.0.24-2.fc44                          fedora
+gstreamer1-plugins-base.x86_64                 1.28.9-1.fc44                          updates
+gstreamer1.x86_64                              1.28.9-1.fc44                          updates
+gtk3.x86_64                                    3.24.52-2.fc44                         updates
+gtk-update-icon-cache.x86_64                   3.24.52-2.fc44                         updates
+gts.x86_64                                     0.7.6-52.20121130.fc44                 fedora
+gzip.x86_64                                    1.14-2.fc44                            7221a019451b480f9da29ab1278980ef
+harfbuzz.x86_64                                14.1.0-2.fc44                          updates
+hicolor-icon-theme.noarch                      0.18-3.fc44                            fedora
+highway.x86_64                                 1.3.0-2.fc44                           fedora
+hiredis.x86_64                                 1.2.0-8.fc44                           7221a019451b480f9da29ab1278980ef
+hostname.x86_64                                3.25-4.fc44                            fedora
+htop.x86_64                                    3.4.1-3.fc44                           fedora
+hwdata.noarch                                  0.413-1.fc44                           updates
+hwloc-libs.x86_64                              2.14.0-1.fc44                          updates
+icu-tzdata.noarch                              2026f-1.fc44.remi                      remi
+ilbc.x86_64                                    3.0.4-19.fc44                          fedora
+ima-evm-utils-libs.x86_64                      1.6.2-8.fc44                           7221a019451b480f9da29ab1278980ef
+inih-cpp.x86_64                                62-2.fc44                              fedora
+inih.x86_64                                    62-2.fc44                              fedora
+inotify-tools.x86_64                           4.23.9.0-6.fc44                        fedora
+Installed packages
+intel-mediasdk.x86_64                          23.2.2-11.fc44                         updates
+intel-vpl-gpu-rt.x86_64                        26.3.4-1.fc44                          updates
+iproute.x86_64                                 6.17.0-2.fc44                          7221a019451b480f9da29ab1278980ef
+iptables-legacy-libs.x86_64                    1.8.11-13.fc44                         fedora
+iptables-legacy.x86_64                         1.8.11-13.fc44                         fedora
+iptables-libs.x86_64                           1.8.11-13.fc44                         fedora
+iputils.x86_64                                 20250605-2.fc44                        7221a019451b480f9da29ab1278980ef
+iso-codes.noarch                               4.20.1-3.fc44                          fedora
+jansson.x86_64                                 2.14-4.fc44                            fedora
+jbig2dec-libs.x86_64                           0.20-8.fc44                            fedora
+jbigkit-libs.x86_64                            2.1-33.fc44                            fedora
+jdk-26.x86_64                                  2000:26.0.2-10                         @commandline
+jemalloc.x86_64                                5.3.0-14.fc44                          fedora
+jq.x86_64                                      1.8.1-3.fc44                           updates
+jsoncpp.x86_64                                 1.9.6-3.fc44                           fedora
+json-c.x86_64                                  0.18-8.fc44                            7221a019451b480f9da29ab1278980ef
+json-glib.x86_64                               1.10.8-5.fc44                          fedora
+kbd-legacy.noarch                              2.9.0-4.fc44                           updates
+kbd-misc.noarch                                2.9.0-4.fc44                           updates
+kbd.x86_64                                     2.9.0-4.fc44                           updates
+kernel-headers.x86_64                          7.3.3-200.fc44                         updates
+keyutils-libs-devel.x86_64                     1.6.3-7.fc44                           fedora
+keyutils-libs.x86_64                           1.6.3-7.fc44                           7221a019451b480f9da29ab1278980ef
+kmod-libs.x86_64                               34.2-4.fc44                            7221a019451b480f9da29ab1278980ef
+kmod.x86_64                                    34.2-4.fc44                            7221a019451b480f9da29ab1278980ef
+krb5-devel.x86_64                              1.22.3-1.fc44                          updates
+krb5-libs.x86_64                               1.22.3-1.fc44                          updates
+kubectl.x86_64                                 1.37.3-150500.1.1                      kubernetes
+lame-libs.x86_64                               3.100-21.fc44                          fedora
+lasi.x86_64                                    1.1.3-18.fc44                          fedora
+lcms2.x86_64                                   2.16-7.fc44                            fedora
+less-color.x86_64                              710-2.fc44                             updates
+less.x86_64                                    710-2.fc44                             updates
+libacl.x86_64                                  2.4.0-1.fc44                           updates
+libaom.x86_64                                  3.15.3-1.fc44                          updates
+libarchive.x86_64                              3.8.7-1.fc44                           updates
+libaribcaption.x86_64                          1.1.1-4.fc44                           fedora
+libassuan.x86_64                               2.5.7-5.fc44                           7221a019451b480f9da29ab1278980ef
+libasyncns.x86_64                              0.8-34.fc44                            updates
+libatomic.x86_64                               16.2.1-3.fc44                          updates
+libattr.x86_64                                 2.6.0-1.fc44                           updates
+libavcodec-free.x86_64                         8.1.3-3.fc44                           updates
+libavformat-free.x86_64                        8.1.3-3.fc44                           updates
+libavif.x86_64                                 1.3.0-4.fc44                           fedora
+libavutil-free.x86_64                          8.1.3-3.fc44                           updates
+libblkid.x86_64                                2.41.6-1.fc44                          updates
+libbluray.x86_64                               1.4.0-3.fc44                           fedora
+libbpf.x86_64                                  2:1.6.3-2.fc44                         updates
+libbrotli.x86_64                               1.2.1-1.fc44                           updates
+libbsd.x86_64                                  0.12.2-7.fc44                          fedora
+libcamera-ipa.x86_64                           0.7.2-2.fc44                           updates
+libcamera.x86_64                               0.7.2-2.fc44                           updates
+libcanberra-gtk3.x86_64                        0.30-39.fc44                           fedora
+libcanberra.x86_64                             0.30-39.fc44                           fedora
+libcap-ng.x86_64                               0.9.6-1.fc44                           updates
+libcap.x86_64                                  2.78-1.fc44                            updates
+libcbor.x86_64                                 0.13.0-2.fc44                          7221a019451b480f9da29ab1278980ef
+libcgroup.x86_64                               3.0-10.fc44                            fedora
+libchromaprint.x86_64                          1.6.0-4.fc44                           fedora
+libcloudproviders.x86_64                       0.4.1-1.fc44                           updates
+libcom_err-devel.x86_64                        1.47.3-4.fc44                          fedora
+libcom_err.x86_64                              1.47.3-4.fc44                          7221a019451b480f9da29ab1278980ef
+libcomps.x86_64                                0.1.25-1.fc44                          updates
+libcue.x86_64                                  2.3.0-14.fc44                          fedora
+libcurl-devel.x86_64                           8.18.0-14.fc44                         updates
+libcurl.x86_64                                 8.18.0-14.fc44                         updates
+libdatrie.x86_64                               0.2.14-2.fc44                          fedora
+libdav1d.x86_64                                1.5.5-1.fc44                           updates
+libdnf5-cli.x86_64                             5.4.8.0-2.fc44                         updates
+libdnf5-plugin-expired-pgp-keys.x86_64         5.4.8.0-2.fc44                         updates
+libdnf5-plugin-systemd-inhibit.x86_64          5.4.8.0-2.fc44                         updates
+libdnf5.x86_64                                 5.4.8.0-2.fc44                         updates
+libdnf.x86_64                                  0.76.0-1.fc44                          updates
+libdrm.x86_64                                  2.4.134-1.fc44                         updates
+libdvdnav.x86_64                               7.0.0-1.fc44                           fedora
+libdvdread.x86_64                              7.0.1-1.fc44                           fedora
+libebur128.x86_64                              1.2.6-15.fc44                          fedora
+libeconf.x86_64                                0.7.9-3.fc44                           7221a019451b480f9da29ab1278980ef
+libedit.x86_64                                 3.1-59.20260512cvs.fc44                updates
+libepoxy.x86_64                                1.5.10-12.fc44                         fedora
+libevent.x86_64                                2.1.13-1.fc44                          updates
+libfdisk.x86_64                                2.41.6-1.fc44                          updates
+libffi-devel.x86_64                            3.5.2-2.fc44                           fedora
+libffi.x86_64                                  3.5.2-2.fc44                           7221a019451b480f9da29ab1278980ef
+libfido2.x86_64                                1.16.0-5.fc44                          7221a019451b480f9da29ab1278980ef
+libfsverity.x86_64                             1.6-4.fc44                             7221a019451b480f9da29ab1278980ef
+libgcc.i686                                    16.2.1-3.fc44                          updates
+libgcc.x86_64                                  16.2.1-3.fc44                          updates
+libgcrypt.x86_64                               1.12.2-1.fc44                          updates
+libgexiv2.x86_64                               0.16.2-1.fc44                          updates
+libgit2.x86_64                                 1.9.7-1.fc44                           updates
+libglvnd-egl.x86_64                            1:1.7.0-9.fc44                         fedora
+libglvnd-gles.x86_64                           1:1.7.0-9.fc44                         fedora
+libglvnd-glx.x86_64                            1:1.7.0-9.fc44                         fedora
+libglvnd.x86_64                                1:1.7.0-9.fc44                         fedora
+libgomp.x86_64                                 16.2.1-3.fc44                          updates
+libgpg-error.x86_64                            1.58-2.fc44                            7221a019451b480f9da29ab1278980ef
+libgsf.x86_64                                  1.14.61-3.fc44                         updates
+libgs.x86_64                                   10.06.0-4.fc44                         updates
+libgudev.x86_64                                238-9.fc44                             fedora
+libgusb.x86_64                                 0.4.9-5.fc44                           fedora
+libgxps.x86_64                                 0.3.2-12.fc44                          fedora
+libheif-ffmpeg.x86_64                          1.23.7-1.fc44                          updates
+libheif.x86_64                                 1.23.7-1.fc44                          updates
+libibverbs.x86_64                              61.1^20260812git975bdaf-1.fc44         updates
+libICE.x86_64                                  1.1.2-4.fc44                           fedora
+libicu78.x86_64                                78.3-2.fc44.remi                       remi
+libicu-devel.x86_64                            77.1-4.fc44                            updates
+libicu.x86_64                                  77.1-4.fc44                            updates
+libidn2-devel.x86_64                           2.3.8-3.fc44                           fedora
+libidn2.x86_64                                 2.3.8-3.fc44                           7221a019451b480f9da29ab1278980ef
+libijs.x86_64                                  0.35-26.fc44                           fedora
+libimagequant.x86_64                           4.1.0-2.fc44                           fedora
+libimobiledevice-glue.x86_64                   1.3.2-1.fc44                           updates
+libimobiledevice.x86_64                        1.4.0-3.fc44                           updates
+libipt.x86_64                                  2.1.2-4.fc44                           fedora
+libjpeg-turbo.x86_64                           3.1.3-1.fc44                           fedora
+libjxl.x86_64                                  1:0.11.2-3.fc44                        updates
+libkadm5.x86_64                                1.22.3-1.fc44                          updates
+libksba.x86_64                                 1.6.7-5.fc44                           7221a019451b480f9da29ab1278980ef
+liblastlog2.x86_64                             2.41.6-1.fc44                          updates
+liblc3.x86_64                                  1.1.3-7.fc44                           fedora
+libldac.x86_64                                 2.0.2.3-19.fc44                        fedora
+libldb.x86_64                                  2:4.24.7-1.fc44                        updates
+liblerc.x86_64                                 4.3.0-1.fc44                           updates
+libluv.x86_64                                  1.51.0.2-2.fc44                        fedora
+libmaxminddb.x86_64                            1.14.1-1.fc44                          updates
+libmd.x86_64                                   1.3.0-1.fc44                           updates
+libmnl.x86_64                                  1.0.5-9.fc44                           7221a019451b480f9da29ab1278980ef
+libmodplug.x86_64                              1:0.8.9.0-29.fc44                      fedora
+libmodulemd.x86_64                             2.15.4-1.fc44                          updates
+libmount.x86_64                                2.41.6-1.fc44                          updates
+libmpc.x86_64                                  1.4.1-1.fc44                           updates
+libndp.x86_64                                  1.9-5.fc44                             7221a019451b480f9da29ab1278980ef
+libnetfilter_conntrack.x86_64                  1.1.1-1.fc44                           fedora
+libnet.x86_64                                  1.3-7.fc44                             fedora
+libnfnetlink.x86_64                            1.0.1-32.fc44                          fedora
+libnftnl.x86_64                                1.3.1-2.fc44                           fedora
+libnghttp2-devel.x86_64                        1.68.0-5.fc44                          updates
+libnghttp2.x86_64                              1.68.0-5.fc44                          updates
+libnghttp3-devel.x86_64                        1.19.0-1.fc44                          updates
+libnghttp3.x86_64                              1.19.0-1.fc44                          updates
+libnl3.x86_64                                  3.12.0-3.fc44                          7221a019451b480f9da29ab1278980ef
+libnotify.x86_64                               0.8.9-1.fc44                           updates
+libnsl2.x86_64                                 2.0.1-5.fc44                           7221a019451b480f9da29ab1278980ef
+libogg.x86_64                                  2:1.3.6-2.fc44                         fedora
+libomp-devel.x86_64                            22.1.8-4.fc44                          updates
+libomp.x86_64                                  22.1.8-4.fc44                          updates
+libopenjph.x86_64                              0.25.3-3.fc44                          fedora
+libopenmpt.x86_64                              0.8.10-1.fc44                          updates
+libosinfo.x86_64                               1.12.0-5.fc44                          fedora
+libpaper.x86_64                                1:2.1.1-10.fc44                        fedora
+libpcap.x86_64                                 14:1.10.7-1.fc44                       updates
+libpciaccess.x86_64                            0.16-17.fc44                           fedora
+libpipeline.x86_64                             1.5.8-4.fc44                           7221a019451b480f9da29ab1278980ef
+libpkgconf.x86_64                              2.5.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+libplist.x86_64                                2.7.0-1.fc44                           updates
+libpng.x86_64                                  2:1.6.59-1.fc44                        updates
+libproxy.x86_64                                0.5.12-2.fc44                          fedora
+libpsl-devel.x86_64                            0.21.5-7.fc44                          fedora
+libpsl.x86_64                                  0.21.5-7.fc44                          7221a019451b480f9da29ab1278980ef
+libpwquality.x86_64                            1.4.5-15.fc44                          7221a019451b480f9da29ab1278980ef
+librabbitmq.x86_64                             0.18.1-1.fc44                          updates
+librepo.x86_64                                 1.22.0-1.fc44                          updates
+librist.x86_64                                 0.2.11-1.fc44                          fedora
+librsvg2.x86_64                                2.62.4-1.fc44                          updates
+libsamplerate.x86_64                           0.2.2-12.fc44                          fedora
+libsbc.x86_64                                  2.1-2.fc44                             fedora
+libseccomp.x86_64                              2.6.1-2.fc44                           updates
+libselinux-devel.x86_64                        3.11-2.fc44                            updates
+libselinux-utils.x86_64                        3.11-2.fc44                            updates
+libselinux.x86_64                              3.11-2.fc44                            updates
+libsemanage.x86_64                             3.11-1.fc44                            updates
+libsepol-devel.x86_64                          3.11-1.fc44                            updates
+libsepol.x86_64                                3.11-1.fc44                            updates
+libserf.x86_64                                 1.3.10-13.fc44                         fedora
+libsmartcols.x86_64                            2.41.6-1.fc44                          updates
+libsmbclient.x86_64                            2:4.24.7-1.fc44                        updates
+libSM.x86_64                                   1.2.5-4.fc44                           fedora
+libsndfile.x86_64                              1.2.2-11.fc44                          fedora
+libsodium.x86_64                               1.0.22-1.fc44                          updates
+libsolv.x86_64                                 0.7.41-1.fc44                          updates
+libsoup3.x86_64                                3.6.6-11.fc44                          updates
+libssh2.x86_64                                 1.11.1-9.fc44                          updates
+libssh-config.noarch                           0.12.2-1.fc44                          updates
+libssh-devel.x86_64                            0.12.2-1.fc44                          updates
+libssh.x86_64                                  0.12.2-1.fc44                          updates
+libstdc++-devel.x86_64                         16.2.1-3.fc44                          updates
+libstdc++.x86_64                               16.2.1-3.fc44                          updates
+libstemmer.x86_64                              3.0.1-11.fc44                          fedora
+libswresample-free.x86_64                      8.1.3-3.fc44                           updates
+libtalloc.x86_64                               2.4.4-1.fc44                           fedora
+libtasn1.x86_64                                4.21.0-1.fc44                          7221a019451b480f9da29ab1278980ef
+libtdb.x86_64                                  1.4.15-1.fc44                          fedora
+libtevent.x86_64                               0.17.1-4.fc44                          fedora
+libtextstyle.x86_64                            0.26-5.fc44                            updates
+libthai.x86_64                                 0.1.30-2.fc44                          fedora
+libtheora.x86_64                               1:1.1.1-41.fc44                        fedora
+libtiff.x86_64                                 4.7.2-3.fc44                           updates
+libtinysparql.x86_64                           3.11.1-1.fc44                          updates
+libtirpc.x86_64                                1.3.8-0.fc44                           updates
+libtool-ltdl.x86_64                            2.5.4-10.fc44                          7221a019451b480f9da29ab1278980ef
+libtree-sitter.x86_64                          0.26.13-1.fc44                         updates
+libudfread.x86_64                              1.2.0-3.fc44                           fedora
+libunistring.x86_64                            1.1-11.fc44                            7221a019451b480f9da29ab1278980ef
+libunwind.x86_64                               1.8.3-4.fc44                           updates
+libusb1.x86_64                                 1.0.30-1.fc44                          updates
+libusbmuxd.x86_64                              2.1.1-1.fc44                           updates
+libutempter.x86_64                             1.2.1-20.fc44                          fedora
+libuuid.x86_64                                 2.41.6-1.fc44                          updates
+libuv.x86_64                                   1:1.52.1-2.fc44                        updates
+libva.x86_64                                   2.23.0-3.fc44                          fedora
+libvdpau.x86_64                                1.5-11.fc44                            fedora
+libverto-devel.x86_64                          0.3.2-12.fc44                          fedora
+libverto.x86_64                                0.3.2-12.fc44                          7221a019451b480f9da29ab1278980ef
+libvisual.x86_64                               1:0.4.2-4.fc44                         fedora
+libvmaf.x86_64                                 3.0.0-5.fc44                           fedora
+libvorbis.x86_64                               1:1.3.7-14.fc44                        fedora
+libvpl.x86_64                                  1:2.17.0-1.fc44                        updates
+libvpx.x86_64                                  1.15.0-5.fc44                          fedora
+libvterm.x86_64                                0.3.3-7.fc44                           fedora
+libwayland-client.x86_64                       1.26.0-1.fc44                          updates
+libwayland-cursor.x86_64                       1.26.0-1.fc44                          updates
+libwayland-egl.x86_64                          1.26.0-1.fc44                          updates
+libwbclient.x86_64                             2:4.24.7-1.fc44                        updates
+libwebp.x86_64                                 1.6.0-3.fc44                           fedora
+libX11-common.noarch                           1.8.13-3.fc44                          updates
+libX11.x86_64                                  1.8.13-3.fc44                          updates
+libX11-xcb.x86_64                              1.8.13-3.fc44                          updates
+libXau.x86_64                                  1.0.12-4.fc44                          fedora
+libxcb.x86_64                                  1.17.0-7.fc44                          fedora
+libXcomposite.x86_64                           0.4.6-7.fc44                           fedora
+libxcrypt-devel.x86_64                         4.5.2-3.fc44                           fedora
+libxcrypt.x86_64                               4.5.2-3.fc44                           7221a019451b480f9da29ab1278980ef
+libXcursor.x86_64                              1.2.3-4.fc44                           fedora
+libXdamage.x86_64                              1.1.6-7.fc44                           fedora
+libXext.x86_64                                 1.3.6-5.fc44                           fedora
+libXfixes.x86_64                               6.0.1-7.fc44                           fedora
+libXft.x86_64                                  2.3.8-10.fc44                          fedora
+libXinerama.x86_64                             1.1.5-10.fc44                          fedora
+libXi.x86_64                                   1.8.3-1.fc44                           updates
+libxkbcommon.x86_64                            1.13.1-2.fc44                          7221a019451b480f9da29ab1278980ef
+libxml2-devel.x86_64                           2.12.10-6.fc44                         fedora
+libxml2.x86_64                                 2.12.10-6.fc44                         7221a019451b480f9da29ab1278980ef
+libXmu.x86_64                                  1.2.1-5.fc44                           fedora
+libXpm.x86_64                                  3.5.17-7.fc44                          fedora
+libXrandr.x86_64                               1.5.4-7.fc44                           fedora
+libXrender.x86_64                              0.9.12-4.fc44                          fedora
+libxshmfence.x86_64                            1.3.2-8.fc44                           fedora
+libxslt.x86_64                                 1.1.43-6.fc44                          fedora
+libXtst.x86_64                                 1.2.5-4.fc44                           fedora
+libXt.x86_64                                   1.3.1-4.fc44                           fedora
+libXv.x86_64                                   1.0.13-4.fc44                          fedora
+libXxf86vm.x86_64                              1.1.6-4.fc44                           fedora
+libyaml.x86_64                                 0.2.5-18.fc44                          7221a019451b480f9da29ab1278980ef
+libyuv.x86_64                                  0-0.61.20260213git6067afd.fc44         fedora
+libzip-devel.x86_64                            1.12.1-1.fc44.remi                     remi
+libzip.x86_64                                  1.12.1-1.fc44.remi                     remi
+libzstd-devel.x86_64                           1.6.0-1.fc44                           updates
+libzstd.x86_64                                 1.6.0-1.fc44                           updates
+lldb.x86_64                                    22.1.8-4.fc44                          updates
+llhttp.x86_64                                  9.3.1-1.fc44                           fedora
+llvm-filesystem.x86_64                         22.1.8-4.fc44                          updates
+llvm-libs.x86_64                               22.1.8-4.fc44                          updates
+lmdb-libs.x86_64                               0.9.34-2.fc44                          7221a019451b480f9da29ab1278980ef
+lm_sensors-libs.x86_64                         3.6.0-24.fc44                          fedora
+localsearch.x86_64                             3.11.2-1.fc44                          updates
+logrotate.x86_64                               3.22.0-5.fc44                          fedora
+lpcnetfreedv.x86_64                            0.5-10.fc44                            fedora
+lsof.x86_64                                    4.98.0-9.fc44                          7221a019451b480f9da29ab1278980ef
+ltrace.x86_64                                  0.8.1-2.fc44                           fedora
+lttng-ust.x86_64                               2.14.0-5.fc44                          fedora
+lua5.1-lpeg.x86_64                             1.1.0-7.fc44                           fedora
+luajit2.1-luv.x86_64                           1.51.0.2-2.fc44                        fedora
+luajit.x86_64                                  2.1.1767980792-1.fc44                  fedora
+lua-libs.x86_64                                5.4.8-5.fc44                           7221a019451b480f9da29ab1278980ef
+lz4-libs.x86_64                                1.10.0-4.fc44                          7221a019451b480f9da29ab1278980ef
+lzo.x86_64                                     2.10-16.fc44                           fedora
+m4.x86_64                                      1.4.21-1.fc44                          fedora
+mailcap.noarch                                 2.1.54-10.fc44                         fedora
+make.x86_64                                    1:4.4.1-12.fc44                        fedora
+man-db.x86_64                                  2.13.1-3.fc44                          7221a019451b480f9da29ab1278980ef
+man-pages.noarch                               6.13-3.fc44                            7221a019451b480f9da29ab1278980ef
+mariadb-connector-c-config.noarch              3.4.11-1.fc44                          updates
+mariadb-connector-c-devel.x86_64               3.4.11-1.fc44                          updates
+mariadb-connector-c-doc.noarch                 3.4.11-1.fc44                          updates
+mariadb-connector-c.x86_64                     3.4.11-1.fc44                          updates
+mesa-dri-drivers.x86_64                        26.2.8-1.fc44                          updates
+mesa-filesystem.x86_64                         26.2.8-1.fc44                          updates
+mesa-libEGL.x86_64                             26.2.8-1.fc44                          updates
+mesa-libgbm.x86_64                             26.2.8-1.fc44                          updates
+mesa-libGL.x86_64                              26.2.8-1.fc44                          updates
+meson.noarch                                   1.11.2-2.fc44                          updates
+ModemManager-glib.x86_64                       1.24.2-3.fc44                          fedora
+mokutil.x86_64                                 2:0.7.2-3.fc44                         fedora
+mpdecimal.x86_64                               4.0.1-3.fc44                           7221a019451b480f9da29ab1278980ef
+mpfr.x86_64                                    4.2.2-3.fc44                           fedora
+mpg123-libs.x86_64                             1.32.10-3.fc44                         fedora
+nano-default-editor.noarch                     8.7.1-2.fc44                           updates
+nano.x86_64                                    8.7.1-2.fc44                           updates
+ncurses-base.noarch                            6.6-1.fc44                             7221a019451b480f9da29ab1278980ef
+ncurses-c++-libs.x86_64                        6.6-1.fc44                             fedora
+ncurses-devel.x86_64                           6.6-1.fc44                             fedora
+ncurses-libs.x86_64                            6.6-1.fc44                             7221a019451b480f9da29ab1278980ef
+ncurses.x86_64                                 6.6-1.fc44                             fedora
+neovim.x86_64                                  0.12.6-1.fc44                          updates
+netavark.x86_64                                2:1.17.2-1.fc44                        fedora
+netpbm.x86_64                                  11.13.00-2.fc44                        fedora
+nettle.x86_64                                  3.10.1-3.fc44                          7221a019451b480f9da29ab1278980ef
+net-tools.x86_64                               2.0-0.77.20160912git.fc44              fedora
+NetworkManager-libnm.x86_64                    1:1.56.1-2.fc44                        updates
+NetworkManager.x86_64                          1:1.56.1-2.fc44                        updates
+nftables-services.noarch                       1:1.1.6-2.fc44                         fedora
+nftables.x86_64                                1:1.1.6-2.fc44                         fedora
+ngtcp2-crypto-gnutls.x86_64                    1.22.1-1.fc44                          updates
+ngtcp2-crypto-ossl-devel.x86_64                1.22.1-1.fc44                          updates
+ngtcp2-crypto-ossl.x86_64                      1.22.1-1.fc44                          updates
+ngtcp2-devel.x86_64                            1.22.1-1.fc44                          updates
+ngtcp2.x86_64                                  1.22.1-1.fc44                          updates
+ninja-build.x86_64                             1.13.2-2.fc44                          fedora
+nmap-ncat.x86_64                               4:7.92-11.fc44                         updates
+npth.x86_64                                    1.8-4.fc44                             7221a019451b480f9da29ab1278980ef
+nspr.x86_64                                    4.41.0-1.fc44                          updates
+nss-softokn-freebl.x86_64                      3.134.0-1.fc44                         updates
+nss-softokn.x86_64                             3.134.0-1.fc44                         updates
+nss-sysinit.x86_64                             3.134.0-1.fc44                         updates
+nss-util.x86_64                                3.134.0-1.fc44                         updates
+nss.x86_64                                     3.134.0-1.fc44                         updates
+numactl-libs.x86_64                            2.0.19-4.fc44                          fedora
+oniguruma-devel.x86_64                         6.9.10-4.fc44                          fedora
+oniguruma.x86_64                               6.9.10-4.fc44                          fedora
+openapv-libs.x86_64                            1.1.3.0-1.fc44                         updates
+opencore-amr.x86_64                            0.1.6-10.fc44                          fedora
+openh264.x86_64                                2.6.0-3.fc44                           fedora-cisco-openh264
+openjpeg.x86_64                                2.5.4-5.fc44                           updates
+openldap.x86_64                                2.6.16-1.fc44                          updates
+openpgm.x86_64                                 5.3.128-6.fc44                         fedora
+openssh-clients.x86_64                         10.2p1-16.fc44                         updates
+openssh.x86_64                                 10.2p1-16.fc44                         updates
+openssl-devel.x86_64                           1:3.5.9-1.fc44                         updates
+openssl-libs.x86_64                            1:3.5.9-1.fc44                         updates
+openssl.x86_64                                 1:3.5.9-1.fc44                         updates
+opus.x86_64                                    1.6-2.fc44                             fedora
+orc.x86_64                                     0.4.41-3.fc44                          fedora
+osinfo-db.noarch                               20251212-1.fc44                        fedora
+osinfo-db-tools.x86_64                         1.12.0-5.fc44                          fedora
+p11-kit-trust.x86_64                           0.26.6-1.fc44                          updates
+p11-kit.x86_64                                 0.26.6-1.fc44                          updates
+pam-libs.x86_64                                1.7.2-2.fc44                           updates
+pam.x86_64                                     1.7.2-2.fc44                           updates
+pango.x86_64                                   1.57.1-1.fc44                          fedora
+passt-selinux.noarch                           0^20261002.gcba3570-1.fc44             updates
+passt.x86_64                                   0^20261002.gcba3570-1.fc44             updates
+patchutils.x86_64                              0.4.4-3.fc44                           fedora
+patch.x86_64                                   2.8-4.fc44                             fedora
+pciutils-libs.x86_64                           3.15.0-1.fc44                          updates
+pciutils.x86_64                                3.15.0-1.fc44                          updates
+pcre2-devel.x86_64                             10.49-1.fc44                           updates
+pcre2-syntax.noarch                            10.49-1.fc44                           updates
+pcre2-utf16.x86_64                             10.49-1.fc44                           updates
+pcre2-utf32.x86_64                             10.49-1.fc44                           updates
+pcre2.x86_64                                   10.49-1.fc44                           updates
+perl-AutoLoader.noarch                         5.74-525.fc44                          updates
+perl-base.noarch                               2.27-525.fc44                          updates
+perl-B.x86_64                                  1.89-525.fc44                          updates
+perl-Carp.noarch                               1.54-521.fc44                          fedora
+perl-Class-Struct.noarch                       0.68-525.fc44                          updates
+perl-constant.noarch                           1.33-522.fc44                          fedora
+perl-Data-Dumper.x86_64                        2.192-523.fc44                         updates
+perl-Digest-MD5.x86_64                         2.59-521.fc44                          fedora
+perl-Digest.noarch                             1.20-521.fc44                          fedora
+perl-DynaLoader.x86_64                         1.57-525.fc44                          updates
+perl-Encode.x86_64                             4:3.21-521.fc44                        fedora
+perl-Errno.x86_64                              1.38-525.fc44                          updates
+perl-Error.noarch                              1:0.17030-3.fc44                       fedora
+perl-Exporter.noarch                           5.79-521.fc44                          fedora
+perl-Fcntl.x86_64                              1.20-525.fc44                          updates
+perl-File-Basename.noarch                      2.86-525.fc44                          updates
+perl-File-Compare.noarch                       1.100.800-525.fc44                     updates
+perl-File-Copy.noarch                          2.41-525.fc44                          updates
+perl-File-Find.noarch                          1.44-525.fc44                          updates
+perl-FileHandle.noarch                         2.05-525.fc44                          updates
+perl-File-Path.noarch                          2.18-522.fc44                          fedora
+perl-File-stat.noarch                          1.14-525.fc44                          updates
+perl-File-Temp.noarch                          1:0.231.200-2.fc44                     fedora
+perl-Getopt-Long.noarch                        1:2.58-521.fc44                        fedora
+perl-Getopt-Std.noarch                         1.14-525.fc44                          updates
+perl-Git.noarch                                2.56.1-1.fc44                          updates
+perl-HTTP-Tiny.noarch                          0.096-1.fc44                           updates
+perl-if.noarch                                 0.61.000-525.fc44                      updates
+perl-interpreter.x86_64                        4:5.42.3-525.fc44                      updates
+perl-IO-Socket-IP.noarch                       0.43-522.fc44                          fedora
+perl-IO-Socket-SSL.noarch                      2.098-2.fc44                           fedora
+perl-IO.x86_64                                 1.55-525.fc44                          updates
+perl-IPC-Open3.noarch                          1.24-525.fc44                          updates
+perl-libnet.noarch                             3.17-1.fc44                            updates
+perl-libs.x86_64                               4:5.42.3-525.fc44                      updates
+perl-lib.x86_64                                0.65-525.fc44                          updates
+perl-locale.noarch                             1.13-525.fc44                          updates
+perl-MIME-Base32.noarch                        1.303-25.fc44                          fedora
+perl-MIME-Base64.x86_64                        3.16-521.fc44                          fedora
+perl-mro.x86_64                                1.29-525.fc44                          updates
+perl-NDBM_File.x86_64                          1.18-525.fc44                          updates
+perl-Net-SSLeay.x86_64                         1.94-12.fc44                           fedora
+perl-overloading.noarch                        0.02-525.fc44                          updates
+perl-overload.noarch                           1.40-525.fc44                          updates
+perl-parent.noarch                             1:0.244-521.fc44                       fedora
+perl-PathTools.x86_64                          3.94-521.fc44                          fedora
+perl-Pod-Escapes.noarch                        1:1.07-521.fc44                        fedora
+perl-podlators.noarch                          1:6.0.2-522.fc44                       updates
+perl-Pod-Perldoc.noarch                        3.28.01-522.fc44                       fedora
+perl-Pod-Simple.noarch                         1:3.47-4.fc44                          fedora
+perl-Pod-Usage.noarch                          4:2.05-521.fc44                        fedora
+perl-POSIX.x86_64                              2.23-525.fc44                          updates
+perl-Scalar-List-Utils.x86_64                  5:1.70-2.fc44                          fedora
+perl-SelectSaver.noarch                        1.02-525.fc44                          updates
+perl-Socket.x86_64                             4:2.043-1.fc44                         updates
+perl-Storable.x86_64                           1:3.37-522.fc44                        fedora
+perl-Symbol.noarch                             1.09-525.fc44                          updates
+perl-Term-ANSIColor.noarch                     5.01-522.fc44                          fedora
+perl-Term-Cap.noarch                           1.18-521.fc44                          fedora
+perl-TermReadKey.x86_64                        2.38-27.fc44                           fedora
+perl-Text-ParseWords.noarch                    3.31-521.fc44                          fedora
+perl-Text-Tabs+Wrap.noarch                     2024.001-521.fc44                      fedora
+perl-Thread-Queue.noarch                       3.14-521.fc44                          fedora
+perl-threads-shared.x86_64                     1.70-521.fc44                          fedora
+perl-threads.x86_64                            1:2.43-521.fc44                        fedora
+perl-Time-HiRes.x86_64                         4:1.9778-521.fc44                      fedora
+perl-Time-Local.noarch                         2:1.350-521.fc44                       fedora
+perl-Unicode-Normalize.x86_64                  1.32-521.fc44                          fedora
+perl-URI.noarch                                5.36-1.fc44                            updates
+perl-vars.noarch                               1.05-525.fc44                          updates
+pipewire-alsa.x86_64                           1.6.12-1.fc44                          updates
+pipewire-jack-audio-connection-kit-libs.x86_64 1.6.12-1.fc44                          updates
+pipewire-jack-audio-connection-kit.x86_64      1.6.12-1.fc44                          updates
+pipewire-libs.x86_64                           1.6.12-1.fc44                          updates
+pipewire-plugin-libcamera.x86_64               1.6.12-1.fc44                          updates
+pipewire-pulseaudio.x86_64                     1.6.12-1.fc44                          updates
+pipewire.x86_64                                1.6.12-1.fc44                          updates
+pixman.x86_64                                  0.46.2-3.fc44                          fedora
+pkgconf-m4.noarch                              2.5.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+pkgconf-pkg-config.x86_64                      2.5.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+pkgconf.x86_64                                 2.5.1-1.fc44                           7221a019451b480f9da29ab1278980ef
+podman-compose.noarch                          1.6.0-1.fc44                           updates
+podman-sequoia.x86_64                          0.3.2-2.fc44                           updates
+podman.x86_64                                  5:5.8.9-1.fc44                         updates
+policycoreutils.x86_64                         3.11-2.fc44                            updates
+polkit-libs.x86_64                             127-2.fc44.2                           fedora
+polkit-pkla-compat.x86_64                      0.1-32.fc44                            fedora
+polkit.x86_64                                  127-2.fc44.2                           fedora
+poppler-data.noarch                            0.4.11-11.fc44                         fedora
+poppler-glib.x86_64                            26.01.0-6.fc44                         updates
+poppler.x86_64                                 26.01.0-6.fc44                         updates
+popt.x86_64                                    1.19-10.fc44                           7221a019451b480f9da29ab1278980ef
+postgresql-private-libs.x86_64                 18.6-1.fc44                            updates
+postgresql.x86_64                              18.6-1.fc44                            updates
+procps-ng.x86_64                               4.0.6-1.fc44                           7221a019451b480f9da29ab1278980ef
+protobuf-c.x86_64                              1.5.2-2.fc44                           7221a019451b480f9da29ab1278980ef
+psmisc.x86_64                                  23.7-7.fc44                            7221a019451b480f9da29ab1278980ef
+publicsuffix-list-dafsa.noarch                 20260116-1.fc44                        7221a019451b480f9da29ab1278980ef
+publicsuffix-list.noarch                       20260116-1.fc44                        fedora
+pulseaudio-libs.x86_64                         17.0-9.fc44                            fedora
+pulseaudio-utils.x86_64                        17.0-9.fc44                            fedora
+python3-click.noarch                           1:8.3.3-1.fc44                         updates
+python3-dateutil.noarch                        1:2.9.0.post0-7.fc44                   fedora
+python3-dbus.x86_64                            1.4.0-9.fc44                           fedora
+python3-devel.x86_64                           3.14.10-2.fc44                         updates
+python3-distlib.noarch                         0.4.0-5.fc44                           fedora
+python3-distro.noarch                          1.9.0-11.fc44                          fedora
+python3-dnf.noarch                             4.24.0-3.fc44                          fedora
+python3-dnf-plugins-core.noarch                4.10.1-9.fc44                          fedora
+python3-dotenv+cli.noarch                      1.2.2-1.fc44                           updates
+python3-dotenv.noarch                          1.2.2-1.fc44                           updates
+python3-filelock.noarch                        3.15.4-11.fc44                         fedora
+python3-hawkey.x86_64                          0.76.0-1.fc44                          updates
+python3-html2text.noarch                       2025.4.15-6.fc44                       7221a019451b480f9da29ab1278980ef
+python3-libcomps.x86_64                        0.1.25-1.fc44                          updates
+python3-libdnf.x86_64                          0.76.0-1.fc44                          updates
+python3-libs.x86_64                            3.14.10-2.fc44                         updates
+python3-lldb.x86_64                            22.1.8-4.fc44                          updates
+python3-pip.noarch                             26.0.1-3.fc44                          updates
+python3-platformdirs.noarch                    4.9.1-1.fc44                           fedora
+python3-pyyaml.x86_64                          6.0.3-3.fc44                           fedora
+python3-rpm.x86_64                             6.0.2-1.fc44                           updates
+python3-six.noarch                             1.17.0-8.fc44                          fedora
+python3-systemd.x86_64                         235-18.fc44                            fedora
+python3-unbound.x86_64                         1.26.2-1.fc44                          updates
+python3-virtualenv.noarch                      20.35.4-4.fc44                         fedora
+python3.x86_64                                 3.14.10-2.fc44                         updates
+python-pip-wheel.noarch                        26.0.1-3.fc44                          updates
+python-setuptools-wheel.noarch                 80.10.2-3.fc44                         fedora
+python-unversioned-command.noarch              3.14.10-2.fc44                         updates
+qemu-user-static-aarch64.x86_64                2:10.2.2-1.fc44                        fedora
+qemu-user-static-alpha.x86_64                  2:10.2.2-1.fc44                        fedora
+qemu-user-static-arm.x86_64                    2:10.2.2-1.fc44                        fedora
+qemu-user-static-hexagon.x86_64                2:10.2.2-1.fc44                        fedora
+qemu-user-static-hppa.x86_64                   2:10.2.2-1.fc44                        fedora
+qemu-user-static-loongarch64.x86_64            2:10.2.2-1.fc44                        fedora
+qemu-user-static-m68k.x86_64                   2:10.2.2-1.fc44                        fedora
+qemu-user-static-microblaze.x86_64             2:10.2.2-1.fc44                        fedora
+qemu-user-static-mips.x86_64                   2:10.2.2-1.fc44                        fedora
+qemu-user-static-or1k.x86_64                   2:10.2.2-1.fc44                        fedora
+qemu-user-static-ppc.x86_64                    2:10.2.2-1.fc44                        fedora
+qemu-user-static-riscv.x86_64                  2:10.2.2-1.fc44                        fedora
+qemu-user-static-s390x.x86_64                  2:10.2.2-1.fc44                        fedora
+qemu-user-static-sh4.x86_64                    2:10.2.2-1.fc44                        fedora
+qemu-user-static-sparc.x86_64                  2:10.2.2-1.fc44                        fedora
+qemu-user-static.x86_64                        2:10.2.2-1.fc44                        fedora
+qemu-user-static-x86.x86_64                    2:10.2.2-1.fc44                        fedora
+qemu-user-static-xtensa.x86_64                 2:10.2.2-1.fc44                        fedora
+qrencode-libs.x86_64                           4.1.1-12.fc44                          7221a019451b480f9da29ab1278980ef
+rav1e-libs.x86_64                              0.8.1-3.fc44                           fedora
+rdma-core-common.noarch                        61.1^20260812git975bdaf-1.fc44         updates
+readline-devel.x86_64                          8.3-4.fc44                             fedora
+readline.x86_64                                8.3-4.fc44                             7221a019451b480f9da29ab1278980ef
+remi-release.noarch                            44-1.fc44.remi                         @commandline
+rhash.x86_64                                   1.4.5-4.fc44                           fedora
+ripgrep.x86_64                                 15.2.0-1.fc44                          updates
+rocm-smi.x86_64                                7.1.1-4.fc44                           updates
+rpm-build-libs.x86_64                          6.0.2-1.fc44                           updates
+rpm-libs.x86_64                                6.0.2-1.fc44                           updates
+rpm-plugin-selinux.x86_64                      6.0.2-1.fc44                           updates
+rpm-plugin-systemd-inhibit.x86_64              6.0.2-1.fc44                           updates
+rpm-sequoia.x86_64                             1.10.3-2.fc44                          updates
+rpm-sign-libs.x86_64                           6.0.2-1.fc44                           updates
+rpm.x86_64                                     6.0.2-1.fc44                           updates
+rsync.x86_64                                   3.5.2-2.fc44                           updates
+rtkit.x86_64                                   0.11-70.fc44                           fedora
+rust-std-static.x86_64                         1.100.0-1.fc44                         updates
+rust.x86_64                                    1.100.0-1.fc44                         updates
+samba-client-libs.x86_64                       2:4.24.7-1.fc44                        updates
+samba-common.noarch                            2:4.24.7-1.fc44                        updates
+samba-core-libs.x86_64                         2:4.24.7-1.fc44                        updates
+samba-ndr-libs.x86_64                          2:4.24.7-1.fc44                        updates
+sdbus-cpp.x86_64                               2.2.1-2.fc44                           7221a019451b480f9da29ab1278980ef
+sed.x86_64                                     4.9-7.fc44                             7221a019451b480f9da29ab1278980ef
+selinux-policy.noarch                          44.12-1.fc44                           updates
+selinux-policy-targeted.noarch                 44.12-1.fc44                           updates
+setup.noarch                                   2.15.0-28.fc44                         7221a019451b480f9da29ab1278980ef
+shadow-utils-subid.x86_64                      2:4.19.0-7.fc44                        updates
+shadow-utils.x86_64                            2:4.19.0-7.fc44                        updates
+shared-mime-info.x86_64                        2.4-3.fc44                             fedora
+ShellCheck.x86_64                              0.11.0-4.fc44                          fedora
+snappy.x86_64                                  1.2.2-4.fc44                           fedora
+sound-theme-freedesktop.noarch                 0.8-31.fc44                            fedora
+source-highlight.x86_64                        3.1.9-27.fc44                          fedora
+soxr.x86_64                                    0.1.3-21.fc44                          fedora
+spandsp.x86_64                                 0.0.6-22.fc44                          fedora
+spdlog.x86_64                                  1.15.3-4.fc44                          fedora
+speex.x86_64                                   1.2.0-21.fc44                          fedora
+spirv-tools-libs.x86_64                        2026.1-1.fc44                          fedora
+sqlite-devel.x86_64                            3.51.2-3.fc44                          updates
+sqlite-libs.x86_64                             3.51.2-3.fc44                          updates
+sqlite.x86_64                                  3.51.2-3.fc44                          updates
+srt-libs.x86_64                                1.5.7-1.fc44                           updates
+strace.x86_64                                  7.3-1.fc44                             updates
+subversion-libs.x86_64                         1.15.0-2.fc44                          updates
+subversion.x86_64                              1.15.0-2.fc44                          updates
+sudo-python-plugin.x86_64                      1.9.17-10.p2.fc44                      updates
+sudo.x86_64                                    1.9.17-10.p2.fc44                      updates
+svt-av1-libs.x86_64                            3.1.2-2.fc44                           fedora
+symlinks.x86_64                                1.7-14.fc44                            7221a019451b480f9da29ab1278980ef
+systemd-libs.x86_64                            259.10-1.fc44                          updates
+systemd-networkd.x86_64                        259.10-1.fc44                          updates
+systemd-pam.x86_64                             259.10-1.fc44                          updates
+systemd-resolved.x86_64                        259.10-1.fc44                          updates
+systemd-shared.x86_64                          259.10-1.fc44                          updates
+systemd-standalone-sysusers.x86_64             259.10-1.fc44                          updates
+systemd-udev.x86_64                            259.10-1.fc44                          updates
+systemd.x86_64                                 259.10-1.fc44                          updates
+systemtap-client.x86_64                        5.6-1.fc44                             updates
+systemtap-devel.x86_64                         5.6-1.fc44                             updates
+systemtap-runtime.x86_64                       5.6-1.fc44                             updates
+systemtap.x86_64                               5.6-1.fc44                             updates
+tar.x86_64                                     2:1.35-9.fc44                          updates
+tbb.x86_64                                     2022.3.0-3.fc44                        fedora
+tcpdump.x86_64                                 14:4.99.6-3.fc44                       7221a019451b480f9da29ab1278980ef
+time.x86_64                                    1.9-28.fc44                            7221a019451b480f9da29ab1278980ef
+tinysparql.x86_64                              3.11.1-1.fc44                          updates
+tmux.x86_64                                    3.8-2.fc44                             updates
+totem-pl-parser.x86_64                         3.26.7-1.fc44                          updates
+tpm2-tss.x86_64                                4.1.7-1.fc44                           updates
+traceroute.x86_64                              3:2.1.6-4.fc44                         7221a019451b480f9da29ab1278980ef
+tree-sitter-cli.x86_64                         0.26.11-1.fc44                         updates
+tree.x86_64                                    2.2.1-4.fc44                           7221a019451b480f9da29ab1278980ef
+twolame-libs.x86_64                            0.4.0-9.fc44                           fedora
+tzdata.noarch                                  2026f-1.fc44                           updates
+uchardet.x86_64                                0.0.8-10.fc44                          fedora
+unbound-anchor.x86_64                          1.26.2-1.fc44                          updates
+unbound-libs.x86_64                            1.26.2-1.fc44                          updates
+unibilium.x86_64                               2.1.4-1.fc44                           updates
+unzip.x86_64                                   6.0-69.fc44                            7221a019451b480f9da29ab1278980ef
+upower-libs.x86_64                             1.91.5-1.fc44                          updates
+upower.x86_64                                  1.91.5-1.fc44                          updates
+urw-base35-bookman-fonts.noarch                20200910-27.fc44                       fedora
+urw-base35-c059-fonts.noarch                   20200910-27.fc44                       fedora
+urw-base35-d050000l-fonts.noarch               20200910-27.fc44                       fedora
+urw-base35-fonts-common.noarch                 20200910-27.fc44                       fedora
+urw-base35-fonts.noarch                        20200910-27.fc44                       fedora
+urw-base35-gothic-fonts.noarch                 20200910-27.fc44                       fedora
+urw-base35-nimbus-mono-ps-fonts.noarch         20200910-27.fc44                       fedora
+urw-base35-nimbus-roman-fonts.noarch           20200910-27.fc44                       fedora
+urw-base35-nimbus-sans-fonts.noarch            20200910-27.fc44                       fedora
+urw-base35-p052-fonts.noarch                   20200910-27.fc44                       fedora
+urw-base35-standard-symbols-ps-fonts.noarch    20200910-27.fc44                       fedora
+urw-base35-z003-fonts.noarch                   20200910-27.fc44                       fedora
+usbmuxd.x86_64                                 1.1.1^20251205git3ded00c-1.fc44        updates
+usbutils.x86_64                                019-2.fc44                             7221a019451b480f9da29ab1278980ef
+utf8proc.x86_64                                2.11.3-2.fc44                          fedora
+util-linux-core.x86_64                         2.41.6-1.fc44                          updates
+util-linux.x86_64                              2.41.6-1.fc44                          updates
+valgrind-docs.x86_64                           1:3.27.1-1.fc44                        updates
+valgrind-gdb.x86_64                            1:3.27.1-1.fc44                        updates
+valgrind-scripts.x86_64                        1:3.27.1-1.fc44                        updates
+valgrind.x86_64                                1:3.27.1-1.fc44                        updates
+vim-common.noarch                              2:9.2.1302-3.fc44                      updates
+vim-data.noarch                                2:9.2.1302-3.fc44                      updates
+vim-enhanced.x86_64                            2:9.2.1302-3.fc44                      updates
+vim-filesystem.noarch                          2:9.2.1302-3.fc44                      updates
+vim-minimal.x86_64                             2:9.2.1302-3.fc44                      updates
+vo-amrwbenc.x86_64                             0.1.3-24.fc44                          fedora
+webrtc-audio-processing.x86_64                 2.1-5.fc44                             fedora
+wget2-libs.x86_64                              2.3.0-3.fc44                           updates
+wget2-wget.x86_64                              2.3.0-3.fc44                           updates
+wget2.x86_64                                   2.3.0-3.fc44                           updates
+which.x86_64                                   2.25-1.fc44                            updates
+whois-nls.noarch                               5.6.6-1.fc44                           7221a019451b480f9da29ab1278980ef
+whois.x86_64                                   5.6.6-1.fc44                           7221a019451b480f9da29ab1278980ef
+wireplumber-libs.x86_64                        0.5.19-1.fc44                          updates
+wireplumber.x86_64                             0.5.19-1.fc44                          updates
+wl-clipboard.x86_64                            2.2.1^git20251124.e808203-2.fc44       fedora
+wsl-setup.noarch                               1.0.1-16.fc44                          7221a019451b480f9da29ab1278980ef
+xapian-core-libs.x86_64                        1.4.30-2.fc44                          fedora
+xclip.x86_64                                   0.13-26.git11cba61.fc44                fedora
+xdg-desktop-portal-gtk.x86_64                  1.15.3-3.fc44                          fedora
+xdg-desktop-portal.x86_64                      1.22.1-1.fc44                          updates
+xdg-utils.noarch                               1.2.1-5.fc44                           fedora
+xevd-libs.x86_64                               0.5.0-6.fc44                           fedora
+xeve-libs.x86_64                               0.5.1-6.fc44                           fedora
+xeyes.x86_64                                   1.3.0-7.fc44                           fedora
+xkeyboard-config.noarch                        2.47-1.fc44                            7221a019451b480f9da29ab1278980ef
+xml-common.noarch                              0.6.3-68.fc44                          fedora
+xprop.x86_64                                   1.2.8-5.fc44                           fedora
+xsel.x86_64                                    1.2.1-10.fc44                          fedora
+xvidcore.x86_64                                1.3.7-19.fc44                          fedora
+xxd.x86_64                                     2:9.2.1302-3.fc44                      updates
+xxhash-libs.x86_64                             0.8.4-2.fc44                           updates
+xz-devel.x86_64                                1:5.8.2-2.fc44                         fedora
+xz-libs.x86_64                                 1:5.8.2-2.fc44                         7221a019451b480f9da29ab1278980ef
+xz.x86_64                                      1:5.8.2-2.fc44                         fedora
+yq.x86_64                                      4.53.3-1.fc44                          updates
+yyjson.x86_64                                  0.12.0-2.fc44                          fedora
+zchunk-libs.x86_64                             1.5.4-1.fc44                           updates
+zeromq.x86_64                                  4.3.5-22.fc43                          fedora
+zip.x86_64                                     3.0-45.fc44                            7221a019451b480f9da29ab1278980ef
+zlib-ng-compat-devel.x86_64                    2.3.3-3.fc44                           fedora
+zlib-ng-compat.x86_64                          2.3.3-3.fc44                           7221a019451b480f9da29ab1278980ef
+zoxide.x86_64                                  0.9.8-2.fc44                           fedora
+zram-generator-defaults.noarch                 1.2.1-5.fc44                           7221a019451b480f9da29ab1278980ef
+zram-generator.x86_64                          1.2.1-5.fc44                           7221a019451b480f9da29ab1278980ef
+zsh.x86_64                                     5.9-21.fc44                            updates
+zstd.x86_64                                    1.6.0-1.fc44                           updates
+zvbi.x86_64                                    0.2.46-1.fc44                          updates
+
+==========================================
+ FLATPAK
+==========================================
+Flatpak no disponible
+
+==========================================
+ SNAP
+==========================================
+Snap no disponible
+
+==========================================
+ PAQUETES PYTHON
+==========================================
+Package           Version
+----------------- -----------
+alembic           1.20.1
+ast_serialize     0.13.1
+astroid           4.4.1
+blinker           1.9.0
+click             8.5.1
+contourpy         1.4.0
+cycler            0.12.1
+dbus-python       1.4.0
+dill              0.4.1
+distlib           0.4.0
+distro            1.9.0
+dnf               4.24.0
+erdio             0.0.3
+filelock          3.15.4
+Flask             3.1.3
+flask-cors        6.0.5
+Flask-Migrate     4.1.0
+Flask-MySQLdb     2.0.0
+Flask-SQLAlchemy  3.1.1
+fonttools         4.68.0
+html2text         2025.4.15
+isort             9.0.2
+itsdangerous      2.2.0
+Jinja2            3.1.6
+kiwisolver        1.5.1
+libcomps          0.1.25
+libdnf            0.76.0
+librt             0.17.0
+Mako              1.4.3
+MarkupSafe        3.0.4
+matplotlib        3.11.2
+mccabe            0.7.0
+meson             1.11.2
+mypy              2.4.1
+mypy_extensions   1.2.0
+mysqlclient       2.3.2
+numpy             2.5.4
+packaging         26.3
+pathspec          1.1.1
+pillow            13.0.0
+pip               26.0.1
+platformdirs      4.9.1
+podman-compose    1.6.0
+pydbml            1.2.1
+pylint            4.2.0
+pyparsing         3.3.2
+python-dateutil   2.9.0.post0
+python-dotenv     1.2.4
+PyYAML            6.0.3
+rpm               6.0.2
+ruff              0.17.6
+six               1.17.0
+SQLAlchemy        2.1.9
+systemd-python    235
+tomlkit           0.15.3
+typing_extensions 4.16.0
+virtualenv        20.35.4
+Werkzeug          3.1.9
+
+==========================================
+ PAQUETES NODE GLOBAL
+==========================================
+/home/Davolin/.local/share/fnm/node-versions/v26.13.0/installation/lib
+├── @expo/ngrok@4.1.3
+├── @google/gemini-cli@0.71.1
+└── npm@11.20.0
+
+
+==========================================
+ HERRAMIENTAS DETECTADAS
+==========================================
+git             /home/linuxbrew/.linuxbrew/bin/git
+curl            /home/linuxbrew/.linuxbrew/bin/curl
+wget            /usr/sbin/wget
+jq              /usr/sbin/jq
+gcc             /usr/sbin/gcc
+g++             /usr/sbin/g++
+make            /usr/sbin/make
+cmake           /usr/sbin/cmake
+python          /usr/sbin/python
+python3         /usr/sbin/python3
+pip             /usr/sbin/pip
+pip3            /usr/sbin/pip3
+node            /run/user/1000/fnm_multishells/2041_1797311475654/bin/node
+npm             /run/user/1000/fnm_multishells/2041_1797311475654/bin/npm
+npx             /run/user/1000/fnm_multishells/2041_1797311475654/bin/npx
+java            /usr/sbin/java
+javac           /usr/sbin/javac
+rustc           /usr/sbin/rustc
+cargo           /usr/sbin/cargo
+docker          /usr/sbin/docker
+podman          /usr/sbin/podman
+zsh             /home/linuxbrew/.linuxbrew/bin/zsh
+starship        /usr/local/sbin/starship
+fzf             /home/linuxbrew/.linuxbrew/bin/fzf
+zoxide          /home/linuxbrew/.linuxbrew/bin/zoxide
+eza             /usr/sbin/eza
+bat             /home/linuxbrew/.linuxbrew/bin/bat
+htop            /usr/sbin/htop
+tmux            /usr/sbin/tmux
+code            /mnt/c/Users/blasi/AppData/Local/Programs/Microsoft VS Code/bin/code
+
+==========================================
+ BINARIOS EN RUTAS HABITUALES
+==========================================
+
+Directorio: /usr/local/bin
+minikube
+starship
+win32yank.exe
+
+Directorio: /home/Davolin/.local/bin
+adb
+alembic
+composer
+dmypy
+dotenv
+erdio
+expo-browser
+f2py
+flask
+fonttools
+get_gprof
+get_objgraph
+isort
+isort-identify-imports
+mako-render
+mypy
+mypyc
+numpy-config
+pyftmerge
+pyftsubset
+pylint
+pylint-config
+pyreverse
+ruff
+stubgen
+stubtest
+symilar
+ttx
+undill
+wsl-deepclean
+
+==========================================
+ INSTALACIONES MANUALES
+==========================================
+
+Directorio: /opt
+d /opt/containerd
+d /opt/remi
+
+Directorio: /usr/local
+d /usr/local/bin
+d /usr/local/etc
+d /usr/local/games
+d /usr/local/include
+d /usr/local/lib
+d /usr/local/lib64
+d /usr/local/lib64/bpf
+d /usr/local/libexec
+d /usr/local/share
+d /usr/local/share/applications
+d /usr/local/share/info
+d /usr/local/share/man
+d /usr/local/src
+f /usr/local/bin/minikube
+f /usr/local/bin/starship
+f /usr/local/bin/win32yank.exe
+l /usr/local/sbin
+
+Directorio: /home/Davolin/.local
+d /home/Davolin/.local/bin
+d /home/Davolin/.local/bin/Tools
+d /home/Davolin/.local/lib
+d /home/Davolin/.local/lib/python3.14
+d /home/Davolin/.local/share
+d /home/Davolin/.local/share/adminer
+d /home/Davolin/.local/share/atuin
+d /home/Davolin/.local/share/claude
+d /home/Davolin/.local/share/containers
+d /home/Davolin/.local/share/fnm
+d /home/Davolin/.local/share/GitKrakenCLI
+d /home/Davolin/.local/share/gk
+d /home/Davolin/.local/share/man
+d /home/Davolin/.local/share/nvim
+d /home/Davolin/.local/share/pnpm
+d /home/Davolin/.local/share/prisma-dev-nodejs
+d /home/Davolin/.local/share/pvm
+d /home/Davolin/.local/share/uv
+d /home/Davolin/.local/share/vscode-sqltools
+d /home/Davolin/.local/share/weirdo-comics-node
+d /home/Davolin/.local/share/wget
+d /home/Davolin/.local/share/zoxide
+d /home/Davolin/.local/state
+d /home/Davolin/.local/state/claude
+d /home/Davolin/.local/state/lazygit
+d /home/Davolin/.local/state/nvim
+d /home/Davolin/.local/state/pnpm
+d /home/Davolin/.local/state/zsh-autocomplete
+f /home/Davolin/.local/bin/adb
+f /home/Davolin/.local/bin/alembic
+f /home/Davolin/.local/bin/composer
+f /home/Davolin/.local/bin/dmypy
+f /home/Davolin/.local/bin/dotenv
+f /home/Davolin/.local/bin/erdio
+f /home/Davolin/.local/bin/expo-browser
+f /home/Davolin/.local/bin/f2py
+f /home/Davolin/.local/bin/flask
+f /home/Davolin/.local/bin/fonttools
+f /home/Davolin/.local/bin/get_gprof
+f /home/Davolin/.local/bin/get_objgraph
+f /home/Davolin/.local/bin/isort
+f /home/Davolin/.local/bin/isort-identify-imports
+f /home/Davolin/.local/bin/mako-render
+f /home/Davolin/.local/bin/mypy
+f /home/Davolin/.local/bin/mypyc
+f /home/Davolin/.local/bin/numpy-config
+f /home/Davolin/.local/bin/pyftmerge
+f /home/Davolin/.local/bin/pyftsubset
+f /home/Davolin/.local/bin/pylint
+f /home/Davolin/.local/bin/pylint-config
+f /home/Davolin/.local/bin/pyreverse
+f /home/Davolin/.local/bin/ruff
+f /home/Davolin/.local/bin/stubgen
+f /home/Davolin/.local/bin/stubtest
+f /home/Davolin/.local/bin/symilar
+f /home/Davolin/.local/bin/ttx
+f /home/Davolin/.local/bin/undill
+f /home/Davolin/.local/bin/wsl-deepclean
+f /home/Davolin/.local/state/btop.log
+f /home/Davolin/.local/state/dnf5.log
+f /home/Davolin/.local/state/lesshst
+l /home/Davolin/.local/bin/adb.exe
+l /home/Davolin/.local/bin/claude
+l /home/Davolin/.local/bin/python3.12
+l /home/Davolin/.local/bin/python3.13
+l /home/Davolin/.local/bin/python3.15
+l /home/Davolin/.local/bin/renamer
+l /home/Davolin/.local/bin/rn
+
+==========================================
+ FIN
+==========================================
+Software instalado: /home/Davolin/wsl-reports/instalados-20261214-234010.txt

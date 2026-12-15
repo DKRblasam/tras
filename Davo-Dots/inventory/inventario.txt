@@ -1,0 +1,193 @@
+
+==========================================
+ SISTEMA
+==========================================
+Mon Dec 14 11:40:10 PM CST 2026
+Usuario: Davolin
+Hostname: HQROBLASI
+Shell: /home/linuxbrew/.linuxbrew/bin/zsh
+Shell actual: ./Tools/Exporters/wsl-inventor-2.sh
+NAME="Fedora Linux"
+VERSION="44 (WSL)"
+RELEASE_TYPE=stable
+ID=fedora
+VERSION_ID=44
+VERSION_CODENAME=""
+PRETTY_NAME="Fedora Linux 44 (WSL)"
+ANSI_COLOR="0;38;2;60;110;180"
+LOGO=fedora-logo-icon
+CPE_NAME="cpe:/o:fedoraproject:fedora:44"
+DEFAULT_HOSTNAME="fedora"
+HOME_URL="https://fedoraproject.org/"
+DOCUMENTATION_URL="https://docs.fedoraproject.org/en-US/fedora/f44/"
+SUPPORT_URL="https://ask.fedoraproject.org/"
+BUG_REPORT_URL="https://bugzilla.redhat.com/"
+REDHAT_BUGZILLA_PRODUCT="Fedora"
+REDHAT_BUGZILLA_PRODUCT_VERSION=44
+REDHAT_SUPPORT_PRODUCT="Fedora"
+REDHAT_SUPPORT_PRODUCT_VERSION=44
+SUPPORT_END=2027-05-19
+VARIANT="WSL"
+VARIANT_ID=wsl
+
+Kernel:
+Linux HQROBLASI 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+
+==========================================
+ WSL
+==========================================
+Linux version 6.18.33.2-microsoft-standard-WSL2 (root@f1bbfb02316b) (gcc (GCC) 13.2.0, GNU ld (GNU Binutils) 2.41) #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026
+WSL2_GUI_APPS_ENABLED=1
+WSL_DISTRO_NAME=FedoraLinux-44
+WSL_INTEROP=/run/WSL/1941_interop
+WSLENV=WARP_HONOR_PS1/u:WARP_USE_SSH_WRAPPER/u:WARP_SSH_REUSE_CONTROL_MASTER/u:WARP_SHELL_DEBUG_MODE/u:TERM_PROGRAM/u:WARP_IS_LOCAL_SHELL_SESSION/u:SSH_SOCKET_DIR/u:WARP_CLIENT_VERSION/u:WARP_TERMINAL_SESSION_UUID/u:WARP_FOCUS_URL/u:WARP_PROMPT_NODE_VERSION_ENABLED/u:WARP_CLI_AGENT_PROTOCOL_VERSION/u:WARP_INITIAL_WORKING_DIR/pu
+
+==========================================
+ HARDWARE
+==========================================
+model name	: Intel(R) Core(TM) Ultra 7 165U
+
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       781Mi        13Gi       6.1Mi       948Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+Filesystem     Type      Size  Used Avail Use% Mounted on
+none           overlay   7.7G     0  7.7G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none           tmpfs     7.7G  4.0K  7.7G   1% /mnt/wsl
+drivers        9p        475G  368G  108G  78% /usr/lib/wsl/drivers
+/dev/sdd       ext4     1007G   42G  915G   5% /
+none           tmpfs     7.7G   36K  7.7G   1% /mnt/wslg
+none           overlay   7.7G     0  7.7G   0% /usr/lib/wsl/lib
+rootfs         rootfs    7.7G  2.8M  7.7G   1% /init
+none           devtmpfs  7.7G     0  7.7G   0% /dev
+none           tmpfs     7.7G  608K  7.7G   1% /run
+none           tmpfs     7.7G     0  7.7G   0% /run/lock
+none           tmpfs     7.7G     0  7.7G   0% /run/shm
+none           overlay   7.7G   80K  7.7G   1% /mnt/wslg/versions.txt
+none           overlay   7.7G   80K  7.7G   1% /mnt/wslg/doc
+C:\            9p        475G  368G  108G  78% /mnt/c
+D:\            9p        3.7T  1.1T  2.7T  29% /mnt/d
+E:\            9p        698G  267G  431G  39% /mnt/e
+F:\            9p        235G  226G  9.1G  97% /mnt/f
+tmpfs          tmpfs     7.7G  2.5M  7.7G   1% /tmp
+none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs          tmpfs     1.6G   16K  1.6G   1% /run/user/1000
+none           tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+
+==========================================
+ ZSH
+==========================================
+zsh 5.9.2 (x86_64-pc-linux-gnu)
+Archivos de configuración:
+[EXISTE] /home/Davolin/.zshrc
+
+Frameworks:
+[DETECTADO] /home/Davolin/.oh-my-zsh
+
+==========================================
+ SERVICIOS
+==========================================
+  UNIT                     LOAD   ACTIVE SUB     DESCRIPTION
+  containerd.service       loaded active running containerd container runtime
+  dbus-broker.service      loaded active running D-Bus System Message Bus
+  docker.service           loaded active running Docker Application Container Engine
+  getty@tty1.service       loaded active running Getty on tty1
+  NetworkManager.service   loaded active running Network Manager
+  polkit.service           loaded active running Authorization Manager
+  rtkit-daemon.service     loaded active running RealtimeKit Scheduling Policy Service
+  systemd-homed.service    loaded active running Home Area Manager
+  systemd-journald.service loaded active running Journal Service
+  systemd-logind.service   loaded active running User Login Management
+  systemd-oomd.service     loaded active running Userspace Out-Of-Memory (OOM) Killer
+  systemd-resolved.service loaded active running Network Name Resolution
+  systemd-udevd.service    loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service  loaded active running User Database Manager
+  upower.service           loaded active running Daemon for power management
+  user@1000.service        loaded active running User Manager for UID 1000
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+16 loaded units listed.
+
+==========================================
+ RED
+==========================================
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.23.239.117/20 fe80::215:5dff:fe4d:304f/64 
+docker0          DOWN           172.17.0.1/16 
+br-a3ff0d5e3fdd  DOWN           192.168.49.1/24 
+br-ce526759bd4d  DOWN           172.19.0.1/16 
+br-d052cd8dd230  DOWN           172.18.0.1/16 
+
+default via 172.23.224.1 dev eth0 proto kernel 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-d052cd8dd230 proto kernel scope link src 172.18.0.1 linkdown 
+172.19.0.0/16 dev br-ce526759bd4d proto kernel scope link src 172.19.0.1 linkdown 
+172.23.224.0/20 dev eth0 proto kernel scope link src 172.23.239.117 
+192.168.49.0/24 dev br-a3ff0d5e3fdd proto kernel scope link src 192.168.49.1 linkdown 
+
+# This file was automatically generated by WSL. To stop automatic generation of this file, add the following entry to /etc/wsl.conf:
+# [network]
+# generateResolvConf = false
+nameserver 10.255.255.254
+search queretaro.h.local lan
+
+==========================================
+ VARIABLES DE ENTORNO
+==========================================
+ANDROID_HOME=/mnt/c/Users/blasi/AppData/Local/Android/Sdk
+HOMEBREW_CELLAR=/home/linuxbrew/.linuxbrew/Cellar
+HOMEBREW_PREFIX=/home/linuxbrew/.linuxbrew
+HOMEBREW_REPOSITORY=/home/linuxbrew/.linuxbrew/Homebrew
+HOME=/home/Davolin
+LANG=en_US.UTF-8
+PATH=/home/Davolin/.local/share/pvm/versions/8.5.12/bin:/home/Davolin/.local/share/pnpm/bin:/run/user/1000/fnm_multishells/2041_1797311475654/bin:/home/Davolin/.local/share/pvm/bin:/home/Davolin/.local/bin:/mnt/c/Users/blasi/AppData/Local/Android/Sdk/platform-tools:/mnt/c/Users/blasi/AppData/Local/Android/Sdk/emulator:/home/Davolin/.local/share/pnpm:/home/Davolin/.local/share/fnm:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/System32:/mnt/c/Windows:/mnt/c/Windows/System32/WindowsPowerShell/v1.0:/mnt/c/Users/blasi/AppData/Local/Programs/Microsoft VS Code/bin
+SHELL=/home/linuxbrew/.linuxbrew/bin/zsh
+
+==========================================
+ DIRECTORIOS DEL USUARIO
+==========================================
+.app-store
+.atuin
+Backups
+.cache
+.cargo
+.claude
+.composer
+.config
+.copilot
+Dev
+.docker
+.dotnet
+.expo
+.gemini
+.gnupg
+.gradle
+.homebrew
+.java
+.kube
+.local
+.minikube
+Notes
+.npm
+.oh-my-zsh
+.opencode
+Pictures
+.pki
+Projects
+.redhat
+.rest-client
+Scripts
+.ssh
+.subversion
+Tools
+.vscode-server
+wsl-reports
+
+==========================================
+ FIN
+==========================================
+Inventario: /home/Davolin/wsl-reports/inventario-20261214-234010.txt
